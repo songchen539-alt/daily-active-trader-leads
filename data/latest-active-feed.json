@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T20:11:08.517Z",
-  "feed_date": "2026-12-06",
+  "generated_at": "2026-12-07T02:22:16.800Z",
+  "feed_date": "2026-12-07",
   "cadence": "hourly_github_actions",
   "legal_boundary": "Public market and social signals only. No private group scraping and no contact-data enrichment without vendor keys and lawful basis.",
-  "row_count": 116,
+  "row_count": 124,
   "connectors": [
     {
       "source": "CoinGecko",
@@ -19,7 +19,7 @@
     },
     {
       "source": "Google News RSS",
-      "status": "partial_or_limited",
+      "status": "active_public",
       "cadence": "hourly",
       "note": "Public news/topic intent signals, no personal contact data."
     },
@@ -53,176 +53,122 @@
       "source": "Reddit public search",
       "status": "blocked_or_unavailable",
       "note": "crypto futures trading: Command failed: curl -L --silent --show-error --fail --max-time 6 -H accept: application/json -A DailyActiveTraderLeadsBot/0.1 public-signal-monitor https://www.reddit.com/search.json?q=crypto%20futures%20trading&sort=new&t=day&limit=8\ncurl: (22) The requested URL returned error: 403\n",
-      "seen_at": "2026-12-06T20:11:08.517Z"
-    },
-    {
-      "source": "Reddit public search",
-      "status": "blocked_or_unavailable",
-      "note": "silver trading XAGUSD: Command failed: curl -L --silent --show-error --fail --max-time 6 -H accept: application/json -A DailyActiveTraderLeadsBot/0.1 public-signal-monitor https://www.reddit.com/search.json?q=silver%20trading%20XAGUSD&sort=new&t=day&limit=8\ncurl: (22) The requested URL returned error: 403\n",
-      "seen_at": "2026-12-06T20:11:08.517Z"
-    },
-    {
-      "source": "Reddit public search",
-      "status": "blocked_or_unavailable",
-      "note": "Nasdaq options trading: Command failed: curl -L --silent --show-error --fail --max-time 6 -H accept: application/json -A DailyActiveTraderLeadsBot/0.1 public-signal-monitor https://www.reddit.com/search.json?q=Nasdaq%20options%20trading&sort=new&t=day&limit=8\ncurl: (22) The requested URL returned error: 403\n",
-      "seen_at": "2026-12-06T20:11:08.517Z"
-    },
-    {
-      "source": "Reddit public search",
-      "status": "blocked_or_unavailable",
-      "note": "EURUSD trading: Command failed: curl -L --silent --show-error --fail --max-time 6 -H accept: application/json -A DailyActiveTraderLeadsBot/0.1 public-signal-monitor https://www.reddit.com/search.json?q=EURUSD%20trading&sort=new&t=day&limit=8\ncurl: (22) The requested URL returned error: 403\n",
-      "seen_at": "2026-12-06T20:11:08.517Z"
-    },
-    {
-      "source": "Reddit public search",
-      "status": "blocked_or_unavailable",
-      "note": "gold trading XAUUSD: Command failed: curl -L --silent --show-error --fail --max-time 6 -H accept: application/json -A DailyActiveTraderLeadsBot/0.1 public-signal-monitor https://www.reddit.com/search.json?q=gold%20trading%20XAUUSD&sort=new&t=day&limit=8\ncurl: (22) The requested URL returned error: 403\n",
-      "seen_at": "2026-12-06T20:11:08.517Z"
-    },
-    {
-      "source": "Reddit public search",
-      "status": "blocked_or_unavailable",
-      "note": "forex broker MT5: Command failed: curl -L --silent --show-error --fail --max-time 6 -H accept: application/json -A DailyActiveTraderLeadsBot/0.1 public-signal-monitor https://www.reddit.com/search.json?q=forex%20broker%20MT5&sort=new&t=day&limit=8\ncurl: (22) The requested URL returned error: 403\n",
-      "seen_at": "2026-12-06T20:11:08.517Z"
+      "seen_at": "2026-12-07T02:22:16.800Z"
     },
     {
       "source": "Reddit public search",
       "status": "blocked_or_unavailable",
       "note": "stock trading app: Command failed: curl -L --silent --show-error --fail --max-time 6 -H accept: application/json -A DailyActiveTraderLeadsBot/0.1 public-signal-monitor https://www.reddit.com/search.json?q=stock%20trading%20app&sort=new&t=day&limit=8\ncurl: (22) The requested URL returned error: 403\n",
-      "seen_at": "2026-12-06T20:11:08.517Z"
+      "seen_at": "2026-12-07T02:22:16.800Z"
     },
     {
       "source": "Reddit public search",
       "status": "blocked_or_unavailable",
       "note": "bitcoin liquidation: Command failed: curl -L --silent --show-error --fail --max-time 6 -H accept: application/json -A DailyActiveTraderLeadsBot/0.1 public-signal-monitor https://www.reddit.com/search.json?q=bitcoin%20liquidation&sort=new&t=day&limit=8\ncurl: (22) The requested URL returned error: 403\n",
-      "seen_at": "2026-12-06T20:11:08.517Z"
+      "seen_at": "2026-12-07T02:22:16.800Z"
     },
     {
       "source": "Reddit public search",
       "status": "blocked_or_unavailable",
-      "note": "forex trading educator: Command failed: curl -L --silent --show-error --fail --max-time 6 -H accept: application/json -A DailyActiveTraderLeadsBot/0.1 public-signal-monitor https://www.reddit.com/search.json?q=forex%20trading%20educator&sort=new&t=day&limit=8\ncurl: (22) The requested URL returned error: 403\n",
-      "seen_at": "2026-12-06T20:11:08.517Z"
+      "note": "forex broker MT5: Command failed: curl -L --silent --show-error --fail --max-time 6 -H accept: application/json -A DailyActiveTraderLeadsBot/0.1 public-signal-monitor https://www.reddit.com/search.json?q=forex%20broker%20MT5&sort=new&t=day&limit=8\ncurl: (22) The requested URL returned error: 403\n",
+      "seen_at": "2026-12-07T02:22:16.800Z"
+    },
+    {
+      "source": "Reddit public search",
+      "status": "blocked_or_unavailable",
+      "note": "silver trading XAGUSD: Command failed: curl -L --silent --show-error --fail --max-time 6 -H accept: application/json -A DailyActiveTraderLeadsBot/0.1 public-signal-monitor https://www.reddit.com/search.json?q=silver%20trading%20XAGUSD&sort=new&t=day&limit=8\ncurl: (22) The requested URL returned error: 403\n",
+      "seen_at": "2026-12-07T02:22:16.800Z"
     },
     {
       "source": "Reddit public search",
       "status": "blocked_or_unavailable",
       "note": "crypto trading community: Command failed: curl -L --silent --show-error --fail --max-time 6 -H accept: application/json -A DailyActiveTraderLeadsBot/0.1 public-signal-monitor https://www.reddit.com/search.json?q=crypto%20trading%20community&sort=new&t=day&limit=8\ncurl: (22) The requested URL returned error: 403\n",
-      "seen_at": "2026-12-06T20:11:08.517Z"
+      "seen_at": "2026-12-07T02:22:16.800Z"
     },
     {
-      "source": "Google News RSS",
+      "source": "Reddit public search",
       "status": "blocked_or_unavailable",
-      "note": "silver trading XAGUSD: Command failed: curl -L --silent --show-error --fail --max-time 8 -A DailyActiveTraderLeadsBot/0.1 public-signal-monitor https://news.google.com/rss/search?q=silver%20trading%20XAGUSD&hl=en-US&gl=US&ceid=US:en\ncurl: (22) The requested URL returned error: 429\n",
-      "seen_at": "2026-12-06T20:11:08.517Z"
+      "note": "EURUSD trading: Command failed: curl -L --silent --show-error --fail --max-time 6 -H accept: application/json -A DailyActiveTraderLeadsBot/0.1 public-signal-monitor https://www.reddit.com/search.json?q=EURUSD%20trading&sort=new&t=day&limit=8\ncurl: (22) The requested URL returned error: 403\n",
+      "seen_at": "2026-12-07T02:22:16.800Z"
+    },
+    {
+      "source": "Reddit public search",
+      "status": "blocked_or_unavailable",
+      "note": "gold trading XAUUSD: Command failed: curl -L --silent --show-error --fail --max-time 6 -H accept: application/json -A DailyActiveTraderLeadsBot/0.1 public-signal-monitor https://www.reddit.com/search.json?q=gold%20trading%20XAUUSD&sort=new&t=day&limit=8\ncurl: (22) The requested URL returned error: 403\n",
+      "seen_at": "2026-12-07T02:22:16.800Z"
+    },
+    {
+      "source": "Reddit public search",
+      "status": "blocked_or_unavailable",
+      "note": "forex trading educator: Command failed: curl -L --silent --show-error --fail --max-time 6 -H accept: application/json -A DailyActiveTraderLeadsBot/0.1 public-signal-monitor https://www.reddit.com/search.json?q=forex%20trading%20educator&sort=new&t=day&limit=8\ncurl: (22) The requested URL returned error: 403\n",
+      "seen_at": "2026-12-07T02:22:16.800Z"
+    },
+    {
+      "source": "Reddit public search",
+      "status": "blocked_or_unavailable",
+      "note": "Nasdaq options trading: Command failed: curl -L --silent --show-error --fail --max-time 6 -H accept: application/json -A DailyActiveTraderLeadsBot/0.1 public-signal-monitor https://www.reddit.com/search.json?q=Nasdaq%20options%20trading&sort=new&t=day&limit=8\ncurl: (22) The requested URL returned error: 403\n",
+      "seen_at": "2026-12-07T02:22:16.800Z"
     },
     {
       "source": "Public contact prospecting",
       "status": "blocked_or_unavailable",
       "note": "https://substack.com/discover/business/finance: No public pages fetched from seed or candidate contact paths",
-      "seen_at": "2026-12-06T20:11:08.517Z"
-    },
-    {
-      "source": "Public contact prospecting",
-      "status": "blocked_or_unavailable",
-      "note": "https://www.investopedia.com: No public pages fetched from seed or candidate contact paths",
-      "seen_at": "2026-12-06T20:11:08.517Z"
+      "seen_at": "2026-12-07T02:22:16.800Z"
     },
     {
       "source": "Public contact prospecting",
       "status": "blocked_or_unavailable",
       "note": "https://www.forexfactory.com/contact: No public pages fetched from seed or candidate contact paths",
-      "seen_at": "2026-12-06T20:11:08.517Z"
+      "seen_at": "2026-12-07T02:22:16.800Z"
     },
     {
       "source": "Public contact prospecting",
       "status": "blocked_or_unavailable",
       "note": "https://www.fxstreet.com/contact: No public pages fetched from seed or candidate contact paths",
-      "seen_at": "2026-12-06T20:11:08.517Z"
+      "seen_at": "2026-12-07T02:22:16.800Z"
+    },
+    {
+      "source": "Public contact prospecting",
+      "status": "blocked_or_unavailable",
+      "note": "https://www.investopedia.com: No public pages fetched from seed or candidate contact paths",
+      "seen_at": "2026-12-07T02:22:16.800Z"
     },
     {
       "source": "Public contact prospecting",
       "status": "blocked_or_unavailable",
       "note": "https://www.babypips.com/contact: No public pages fetched from seed or candidate contact paths",
-      "seen_at": "2026-12-06T20:11:08.517Z"
-    },
-    {
-      "source": "Public contact prospecting",
-      "status": "blocked_or_unavailable",
-      "note": "https://www.myfxbook.com: No public pages fetched from seed or candidate contact paths",
-      "seen_at": "2026-12-06T20:11:08.517Z"
+      "seen_at": "2026-12-07T02:22:16.800Z"
     },
     {
       "source": "Public contact prospecting",
       "status": "blocked_or_unavailable",
       "note": "https://www.coindesk.com/advertise/: No public pages fetched from seed or candidate contact paths",
-      "seen_at": "2026-12-06T20:11:08.517Z"
+      "seen_at": "2026-12-07T02:22:16.800Z"
+    },
+    {
+      "source": "Public contact prospecting",
+      "status": "blocked_or_unavailable",
+      "note": "https://www.myfxbook.com: No public pages fetched from seed or candidate contact paths",
+      "seen_at": "2026-12-07T02:22:16.800Z"
     },
     {
       "source": "Public contact prospecting",
       "status": "blocked_or_unavailable",
       "note": "https://cointelegraph.com/advertise: No public pages fetched from seed or candidate contact paths",
-      "seen_at": "2026-12-06T20:11:08.517Z"
+      "seen_at": "2026-12-07T02:22:16.800Z"
+    },
+    {
+      "source": "Public contact prospecting",
+      "status": "blocked_or_unavailable",
+      "note": "https://www.dailyfx.com: No public pages fetched from seed or candidate contact paths",
+      "seen_at": "2026-12-07T02:22:16.800Z"
     }
   ],
   "rows": [
     {
-      "lead_id": "MKT-2026-12-06-ethereum",
-      "feed_date": "2026-12-06",
-      "last_seen_at": "2026-12-06T20:11:08.517Z",
-      "freshness_tier": "hot_24h",
-      "lead_type": "Market Signal",
-      "target_product": "Crypto Futures",
-      "market": "Global",
-      "language": "Multi",
-      "source_type": "CoinGecko public API",
-      "source_url": "https://www.coingecko.com/en/coins/ethereum",
-      "activity_signal": "Ethereum 24h change 10.41%",
-      "intent_signal": "Crypto volatility campaign trigger",
-      "activity_score": 100,
-      "compliance_status": "market_signal_no_personal_data",
-      "recommended_offer": "Crypto futures trader feed",
-      "next_action": "Package crypto futures audience and creator topics"
-    },
-    {
-      "lead_id": "MKT-2026-12-06-solana",
-      "feed_date": "2026-12-06",
-      "last_seen_at": "2026-12-06T20:11:08.517Z",
-      "freshness_tier": "hot_24h",
-      "lead_type": "Market Signal",
-      "target_product": "Crypto Futures",
-      "market": "Global",
-      "language": "Multi",
-      "source_type": "CoinGecko public API",
-      "source_url": "https://www.coingecko.com/en/coins/solana",
-      "activity_signal": "Solana 24h change 9.98%",
-      "intent_signal": "Crypto volatility campaign trigger",
-      "activity_score": 100,
-      "compliance_status": "market_signal_no_personal_data",
-      "recommended_offer": "Crypto futures trader feed",
-      "next_action": "Package crypto futures audience and creator topics"
-    },
-    {
-      "lead_id": "MKT-2026-12-06-binancecoin",
-      "feed_date": "2026-12-06",
-      "last_seen_at": "2026-12-06T20:11:08.517Z",
-      "freshness_tier": "hot_24h",
-      "lead_type": "Market Signal",
-      "target_product": "Crypto Futures",
-      "market": "Global",
-      "language": "Multi",
-      "source_type": "CoinGecko public API",
-      "source_url": "https://www.coingecko.com/en/coins/binancecoin",
-      "activity_signal": "BNB 24h change 8.92%",
-      "intent_signal": "Crypto volatility campaign trigger",
-      "activity_score": 96,
-      "compliance_status": "market_signal_no_personal_data",
-      "recommended_offer": "Crypto futures trader feed",
-      "next_action": "Package crypto futures audience and creator topics"
-    },
-    {
-      "lead_id": "MKT-2026-12-06-bitcoin",
-      "feed_date": "2026-12-06",
-      "last_seen_at": "2026-12-06T20:11:08.517Z",
+      "lead_id": "MKT-2026-12-07-bitcoin",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-12-07T02:22:16.800Z",
       "freshness_tier": "hot_24h",
       "lead_type": "Market Signal",
       "target_product": "Crypto Futures",
@@ -230,7 +176,7 @@
       "language": "Multi",
       "source_type": "CoinGecko public API",
       "source_url": "https://www.coingecko.com/en/coins/bitcoin",
-      "activity_signal": "Bitcoin 24h change 7.71%",
+      "activity_signal": "Bitcoin 24h change 7.87%",
       "intent_signal": "Crypto volatility campaign trigger",
       "activity_score": 91,
       "compliance_status": "market_signal_no_personal_data",
@@ -238,45 +184,44 @@
       "next_action": "Package crypto futures audience and creator topics"
     },
     {
-      "lead_id": "RSS-2026-12-06-stocks-options-market-sell-off-2-ai-memory-stocks-to-buy-hand-over-fist-nasdaq",
-      "feed_date": "2026-12-06",
-      "last_seen_at": "2026-12-06T14:15:00.000Z",
-      "freshness_tier": "hot_24h",
-      "lead_type": "Public News Intent Signal",
-      "target_product": "Stocks / Options",
-      "market": "Global",
-      "language": "English",
-      "source_type": "Google News RSS public search",
-      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMFRMQ1loQXhYeXFiM09PVkEwaFBxcF9kSW1TX0lKX0FfV2tRcG5SQ1l4WlZ2LXpXV1MyRUhFQ0cwaS0zdk1yN2xTLXZ4T2c1d3dxeG9ydVhSY0V0M1p1MmhEb19ZUjlxMlQ4a1dTUlFrZU5NQVJPWVZpeVMyeE9yYU0wV05iNmFD?oc=5",
-      "public_author": "Nasdaq",
-      "activity_signal": "Market Sell-Off: 2 AI Memory Stocks to Buy Hand Over Fist - Nasdaq",
-      "intent_signal": "Matched public news query: Nasdaq options trading",
-      "activity_score": 90,
-      "compliance_status": "public_news_signal_no_contact_data",
-      "recommended_offer": "Stock broker comparison and signup flow",
-      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
-    },
-    {
-      "lead_id": "MKT-2026-12-06-ripple",
-      "feed_date": "2026-12-06",
-      "last_seen_at": "2026-12-06T20:11:08.517Z",
+      "lead_id": "MKT-2026-12-07-ethereum",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-12-07T02:22:16.800Z",
       "freshness_tier": "hot_24h",
       "lead_type": "Market Signal",
       "target_product": "Crypto Futures",
       "market": "Global",
       "language": "Multi",
       "source_type": "CoinGecko public API",
-      "source_url": "https://www.coingecko.com/en/coins/ripple",
-      "activity_signal": "XRP 24h change 5.88%",
+      "source_url": "https://www.coingecko.com/en/coins/ethereum",
+      "activity_signal": "Ethereum 24h change 7.29%",
       "intent_signal": "Crypto volatility campaign trigger",
-      "activity_score": 84,
+      "activity_score": 89,
       "compliance_status": "market_signal_no_personal_data",
       "recommended_offer": "Crypto futures trader feed",
       "next_action": "Package crypto futures audience and creator topics"
     },
     {
-      "lead_id": "RSS-2026-12-06-gold-silver-oil-overtrading-4-signs-you-re-trading-too-much-for-oanda-xauusd-by-paradise",
-      "feed_date": "2026-12-06",
+      "lead_id": "MKT-2026-12-07-binancecoin",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-12-07T02:22:16.800Z",
+      "freshness_tier": "hot_24h",
+      "lead_type": "Market Signal",
+      "target_product": "Crypto Futures",
+      "market": "Global",
+      "language": "Multi",
+      "source_type": "CoinGecko public API",
+      "source_url": "https://www.coingecko.com/en/coins/binancecoin",
+      "activity_signal": "BNB 24h change 7.11%",
+      "intent_signal": "Crypto volatility campaign trigger",
+      "activity_score": 88,
+      "compliance_status": "market_signal_no_personal_data",
+      "recommended_offer": "Crypto futures trader feed",
+      "next_action": "Package crypto futures audience and creator topics"
+    },
+    {
+      "lead_id": "RSS-2026-12-07-gold-silver-oil-overtrading-4-signs-you-re-trading-too-much-for-oanda-xauusd-by-paradise",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-06T11:48:42.000Z",
       "freshness_tier": "hot_24h",
       "lead_type": "Public News Intent Signal",
@@ -294,27 +239,84 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-gold-silver-oil-the-major-line-in-the-sand-for-wti-crude-oil-forex-com",
-      "feed_date": "2026-12-06",
-      "last_seen_at": "2026-12-06T02:10:55.000Z",
+      "lead_id": "RSS-2026-12-07-gold-silver-oil-what-will-silver-xagusd-hit-week-of-december-7-2026-decrypt",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-12-06T22:22:19.000Z",
       "freshness_tier": "hot_24h",
       "lead_type": "Public News Intent Signal",
       "target_product": "Metals / Energy CFD",
       "market": "Global",
       "language": "English",
       "source_type": "Google News RSS public search",
-      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeXI5ZlNCVUFmdFlOTXpRekxlZ0xfSTRoVW9sbTdRbjJJLW9YaWZKREFiR3VPRnN3SVJYaEFYSmdPVlFyYllDS3ZvLU1CeUhWS0dicXVybWZYQkcydFJQSGppOTIwdDdKZVliV1dobTk1a1o3NDQyOW1lUm9ZTy1qemRaR3laU3F6UDYtQld1TWtDQQ?oc=5",
-      "public_author": "FOREX.com",
-      "activity_signal": "The Major Line in the Sand for WTI Crude Oil - FOREX.com",
-      "intent_signal": "Matched public news query: crude oil trading WTI",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOFE4eG1RM1A4Y2ZXa1oxQndnTEtBV3NyaVBadExSb0pXTjExYjcyeTNDVjA3X04xUDhCV1A3eVM0OVk0bVdlTWM2aWJ1Yl9WY2t3M2UzZ3I3RktOVG90SjlVOHNMWmRRRGtXLU45ZXRjUFU5b1VYeXNOQTRNNEk4RnBtakc1enpPb09lM1pR?oc=5",
+      "public_author": "Decrypt",
+      "activity_signal": "What will Silver (XAGUSD) hit Week of December 7 2026? - Decrypt",
+      "intent_signal": "Matched public news query: silver trading XAGUSD",
       "activity_score": 82,
       "compliance_status": "public_news_signal_no_contact_data",
       "recommended_offer": "Gold, silver and oil CFD sample feed",
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-stocks-options-osi-3-key-takeaways-for-long-term-investors-nasdaq",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-crypto-futures-asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap-bloomber",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-12-07T01:35:00.000Z",
+      "freshness_tier": "hot_24h",
+      "lead_type": "Public News Intent Signal",
+      "target_product": "Crypto Futures",
+      "market": "Global",
+      "language": "English",
+      "source_type": "Google News RSS public search",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUkltcHZPbzdfblRtWFl6XzlkMlNDbTJXc3hUc3VvMzFaRmR3Rko2MlZ2QjFmb3JVanFDVUZISDZKcW5zcUE1QU9XSTNVQnc5TnJWRVY5MXhlcVpTVHd4Qk5RYVJlRmthcUFXUnJNcEJkcjF5bkNlUW5XdzdvcUJfeEctU3dnOGNxclJpTFlnTXpmcE5mRVJzSXA1RVBHT2ZpNnpickFXdm5MN1JYUzRoZTEwQ1o?oc=5",
+      "public_author": "Bloomberg",
+      "activity_signal": "Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap - Bloomberg",
+      "intent_signal": "Matched public news query: crypto futures trading",
+      "activity_score": 82,
+      "compliance_status": "public_news_signal_no_contact_data",
+      "recommended_offer": "Crypto futures demo and exchange affiliate offer",
+      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
+    },
+    {
+      "lead_id": "RSS-2026-12-07-stocks-options-market-sell-off-2-ai-memory-stocks-to-buy-hand-over-fist-nasdaq",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-12-06T14:15:00.000Z",
+      "freshness_tier": "hot_24h",
+      "lead_type": "Public News Intent Signal",
+      "target_product": "Stocks / Options",
+      "market": "Global",
+      "language": "English",
+      "source_type": "Google News RSS public search",
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMFRMQ1loQXhYeXFiM09PVkEwaFBxcF9kSW1TX0lKX0FfV2tRcG5SQ1l4WlZ2LXpXV1MyRUhFQ0cwaS0zdk1yN2xTLXZ4T2c1d3dxeG9ydVhSY0V0M1p1MmhEb19ZUjlxMlQ4a1dTUlFrZU5NQVJPWVZpeVMyeE9yYU0wV05iNmFD?oc=5",
+      "public_author": "Nasdaq",
+      "activity_signal": "Market Sell-Off: 2 AI Memory Stocks to Buy Hand Over Fist - Nasdaq",
+      "intent_signal": "Matched public news query: Nasdaq options trading",
+      "activity_score": 82,
+      "compliance_status": "public_news_signal_no_contact_data",
+      "recommended_offer": "Stock broker comparison and signup flow",
+      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
+    },
+    {
+      "lead_id": "RSS-2026-12-07-stocks-options-nyse-nasdaq-launch-23-hour-trading-today-what-you-need-to-know-investor-",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-12-06T13:31:00.000Z",
+      "freshness_tier": "hot_24h",
+      "lead_type": "Public News Intent Signal",
+      "target_product": "Stocks / Options",
+      "market": "Global",
+      "language": "English",
+      "source_type": "Google News RSS public search",
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTjh1OFlpUC1feG8xeUdwcFlaZ0VjT18tVnZTc2Z0RVJsYTJPUnlIeUJoSG5EQ09KbFJVSWRHT09vZDV0elV0MWJBczBNaUlzN0ZEaktZeHFXeTVBeFBaNER4YUhaQ1JCV0UwU1g4S2NtbEY1cUZGN0RGbFZNRE9RWEpNZWE2Tm51cmc?oc=5",
+      "public_author": "Investor's Business Daily",
+      "activity_signal": "NYSE, Nasdaq Launch 23-Hour Trading Today: What You Need To Know - Investor's Business Daily",
+      "intent_signal": "Matched public news query: Nasdaq options trading",
+      "activity_score": 82,
+      "compliance_status": "public_news_signal_no_contact_data",
+      "recommended_offer": "Stock broker comparison and signup flow",
+      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
+    },
+    {
+      "lead_id": "RSS-2026-12-07-stocks-options-osi-3-key-takeaways-for-long-term-investors-nasdaq",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-06T14:08:00.000Z",
       "freshness_tier": "hot_24h",
       "lead_type": "Public News Intent Signal",
@@ -332,27 +334,44 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-stocks-options-futu-3-key-takeaways-for-long-term-investors-nasdaq",
-      "feed_date": "2026-12-06",
-      "last_seen_at": "2026-12-06T00:04:00.000Z",
+      "lead_id": "MKT-2026-12-07-ripple",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-12-07T02:22:16.800Z",
       "freshness_tier": "hot_24h",
-      "lead_type": "Public News Intent Signal",
-      "target_product": "Stocks / Options",
+      "lead_type": "Market Signal",
+      "target_product": "Crypto Futures",
       "market": "Global",
-      "language": "English",
-      "source_type": "Google News RSS public search",
-      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1rVGVWY2k2XzdSTkt6Si1JSWk1RW9hRUtfZGxSRHVmMDIyYmY0QTl3N3lTVzItMHpsbGp3S0FrSFFkbktzbk1FeUZGYVhONGRxWkRWYTBfbEhpNGJudXZyVENmcTJuM2pUM29RWW9aOEtkOW5KZlBDZ3lTQ3E?oc=5",
-      "public_author": "Nasdaq",
-      "activity_signal": "Futu: 3 Key Takeaways for Long-Term Investors - Nasdaq",
-      "intent_signal": "Matched public news query: Nasdaq options trading",
-      "activity_score": 82,
-      "compliance_status": "public_news_signal_no_contact_data",
-      "recommended_offer": "Stock broker comparison and signup flow",
-      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
+      "language": "Multi",
+      "source_type": "CoinGecko public API",
+      "source_url": "https://www.coingecko.com/en/coins/ripple",
+      "activity_signal": "XRP 24h change 5.01%",
+      "intent_signal": "Crypto volatility campaign trigger",
+      "activity_score": 80,
+      "compliance_status": "market_signal_no_personal_data",
+      "recommended_offer": "Crypto futures trader feed",
+      "next_action": "Package crypto futures audience and creator topics"
     },
     {
-      "lead_id": "RSS-2026-12-06-fx-mt4-mt5-eurusd-hits-new-nine-year-low-905512015-forex-com",
-      "feed_date": "2026-12-06",
+      "lead_id": "MKT-2026-12-07-solana",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-12-07T02:22:16.800Z",
+      "freshness_tier": "hot_24h",
+      "lead_type": "Market Signal",
+      "target_product": "Crypto Futures",
+      "market": "Global",
+      "language": "Multi",
+      "source_type": "CoinGecko public API",
+      "source_url": "https://www.coingecko.com/en/coins/solana",
+      "activity_signal": "Solana 24h change 4.69%",
+      "intent_signal": "Crypto volatility campaign trigger",
+      "activity_score": 79,
+      "compliance_status": "market_signal_no_personal_data",
+      "recommended_offer": "Crypto futures trader feed",
+      "next_action": "Package crypto futures audience and creator topics"
+    },
+    {
+      "lead_id": "RSS-2026-12-07-fx-mt4-mt5-eurusd-hits-new-nine-year-low-905512015-forex-com",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-06T02:59:05.000Z",
       "freshness_tier": "hot_24h",
       "lead_type": "Public News Intent Signal",
@@ -370,27 +389,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-crypto-futures-bitcoin-sinks-to-41-666-as-3-62b-in-liquidations-shattered-io",
-      "feed_date": "2026-12-06",
-      "last_seen_at": "2026-12-06T01:42:20.000Z",
-      "freshness_tier": "hot_24h",
-      "lead_type": "Public News Intent Signal",
-      "target_product": "Crypto Futures",
-      "market": "Global",
-      "language": "English",
-      "source_type": "Google News RSS public search",
-      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR0h3MVN0Vk1nYVJFakJteUNIRmstaTNlZDJjd3BWNXpnX1RmaXdrdDE5YWNLRGkxOVZsZS1wdHJLYk5pdzVDbDMxOHl1LTljR3VLTmZBTG9jbF9ta21SeDNIMlJUZEJMNXZEUVd1QmJObnVWbGpGQ2dmcERMYlU1QWM4VFRPSmlhaWtha0stbw?oc=5",
-      "public_author": "shattered.io",
-      "activity_signal": "Bitcoin Sinks to $41,666 as $3.62B in Liquidations - shattered.io",
-      "intent_signal": "Matched public news query: bitcoin liquidation",
-      "activity_score": 74,
-      "compliance_status": "public_news_signal_no_contact_data",
-      "recommended_offer": "Crypto futures demo and exchange affiliate offer",
-      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
-    },
-    {
-      "lead_id": "RSS-2026-12-06-gold-silver-oil-gold-analysis-why-does-xau-usd-keep-losing-ground-forex-com",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-gold-silver-oil-gold-analysis-why-does-xau-usd-keep-losing-ground-forex-com",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-05T18:54:41.000Z",
       "freshness_tier": "warm_72h",
       "lead_type": "Public News Intent Signal",
@@ -408,8 +408,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-gold-silver-oil-gold-price-today-xau-usd-below-3-700-before-nfp-mitrade",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-gold-silver-oil-gold-price-today-xau-usd-below-3-700-before-nfp-mitrade",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-04T09:55:45.000Z",
       "freshness_tier": "warm_72h",
       "lead_type": "Public News Intent Signal",
@@ -427,8 +427,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-gold-silver-oil-gold-xauusd-silver-price-forecast-dollar-firms-before-us-nfp-can-gold-ho",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-gold-silver-oil-gold-xauusd-silver-price-forecast-dollar-firms-before-us-nfp-can-gold-ho",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-04T06:04:02.000Z",
       "freshness_tier": "warm_72h",
       "lead_type": "Public News Intent Signal",
@@ -446,8 +446,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-gold-silver-oil-gold-a-safe-haven-amid-economic-uncertainty-for-oanda-xauusd-by-paradise",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-gold-silver-oil-gold-a-safe-haven-amid-economic-uncertainty-for-oanda-xauusd-by-paradise",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-05T02:30:37.000Z",
       "freshness_tier": "warm_72h",
       "lead_type": "Public News Intent Signal",
@@ -465,8 +465,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-gold-silver-oil-gold-price-analysis-today-forex-gold-analysis-xau-usd-analysis-december-",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-gold-silver-oil-gold-price-analysis-today-forex-gold-analysis-xau-usd-analysis-december-",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-04T03:39:05.000Z",
       "freshness_tier": "warm_72h",
       "lead_type": "Public News Intent Signal",
@@ -484,8 +484,84 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-gold-silver-oil-wti-crude-oil-futures-drop-3-to-83-on-4th-week-of-inventory-builds-cme-g",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-gold-silver-oil-gold-xauusd-silver-platinum-forecasts-gold-rebounds-from-session-lows-af",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-12-05T02:12:00.000Z",
+      "freshness_tier": "warm_72h",
+      "lead_type": "Public News Intent Signal",
+      "target_product": "Metals / Energy CFD",
+      "market": "Global",
+      "language": "English",
+      "source_type": "Google News RSS public search",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdXZHbzdOblZKaXpXWnU5eHBSbk9pWmdtVjM2X21nN3JVRXhxbGdlTUFIdWZLYjJHV0FadmFHNWlJVEMzTWgzZkxLbTFYa0tUU0J6RWI5dDNhcm1jbjRlRzIyZW02R1lPQ0JiTFZoSVlWeVUydUNBZi1HaHNQUXMtNEdFbldRWk1OZ3VjWmNNVmR6MS05WFVkOHJXc3V2blhUZHJoQXBDSWRVWVRXME9aT3hHY3kycElqdlBBV3ozUGxqS3hEbHVPWEtxMWJrRnNmNmNj?oc=5",
+      "public_author": "FXEmpire",
+      "activity_signal": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Rebounds From Session Lows After NFP Report - FXEmpire",
+      "intent_signal": "Matched public news query: gold trading XAUUSD",
+      "activity_score": 70,
+      "compliance_status": "public_news_signal_no_contact_data",
+      "recommended_offer": "Gold, silver and oil CFD sample feed",
+      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
+    },
+    {
+      "lead_id": "RSS-2026-12-07-gold-silver-oil-xag-usd-chart-rate-xag-usd-trading-forex-com",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-12-04T08:00:00.000Z",
+      "freshness_tier": "warm_72h",
+      "lead_type": "Public News Intent Signal",
+      "target_product": "Metals / Energy CFD",
+      "market": "Global",
+      "language": "English",
+      "source_type": "Google News RSS public search",
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wMnc1ei1PVE9wWnI3ell6b2laWVlEZGJjbEhDeHd5QmVOWUtJSFVaQWpENVdJVDJ3d1F4eWp1MGZpS1JuQXlodWtjZjAxVzVNWThuXzhlNlkxUkw4RjRmZ0ozMA?oc=5",
+      "public_author": "FOREX.com",
+      "activity_signal": "XAG USD Chart & Rate - XAG USD Trading - FOREX.com",
+      "intent_signal": "Matched public news query: silver trading XAGUSD",
+      "activity_score": 70,
+      "compliance_status": "public_news_signal_no_contact_data",
+      "recommended_offer": "Gold, silver and oil CFD sample feed",
+      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
+    },
+    {
+      "lead_id": "RSS-2026-12-07-gold-silver-oil-the-major-line-in-the-sand-for-wti-crude-oil-forex-com",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-12-06T02:10:55.000Z",
+      "freshness_tier": "warm_72h",
+      "lead_type": "Public News Intent Signal",
+      "target_product": "Metals / Energy CFD",
+      "market": "Global",
+      "language": "English",
+      "source_type": "Google News RSS public search",
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeXI5ZlNCVUFmdFlOTXpRekxlZ0xfSTRoVW9sbTdRbjJJLW9YaWZKREFiR3VPRnN3SVJYaEFYSmdPVlFyYllDS3ZvLU1CeUhWS0dicXVybWZYQkcydFJQSGppOTIwdDdKZVliV1dobTk1a1o3NDQyOW1lUm9ZTy1qemRaR3laU3F6UDYtQld1TWtDQQ?oc=5",
+      "public_author": "FOREX.com",
+      "activity_signal": "The Major Line in the Sand for WTI Crude Oil - FOREX.com",
+      "intent_signal": "Matched public news query: crude oil trading WTI",
+      "activity_score": 70,
+      "compliance_status": "public_news_signal_no_contact_data",
+      "recommended_offer": "Gold, silver and oil CFD sample feed",
+      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
+    },
+    {
+      "lead_id": "RSS-2026-12-07-gold-silver-oil-crude-oil-forecast-could-renewed-strikes-in-iran-take-wti-back-to-90-sto",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-12-05T15:58:09.000Z",
+      "freshness_tier": "warm_72h",
+      "lead_type": "Public News Intent Signal",
+      "target_product": "Metals / Energy CFD",
+      "market": "Global",
+      "language": "English",
+      "source_type": "Google News RSS public search",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUWFVUjQ1VEh2czYtYWVfUW51RDVrOEYxU1FrN1dFT2Rtem1MQVcyaUREd0w0T3VjYUMyeXVwQ2ZKTUY1WmZnMjQ3ODg1b1pTX2htTi1MRTBtNTVKYWNRVFV0V21GUzdvZHBXVVlpWHBwRkpiZ2tWMll3UnFVYTlrOEJ3VHZ4UWkwVGM3OEszNTNpU0JPNlEyaXUzM09zM25OMHBQY0xwaHRMcUdQVHFLLUU3NWN2TEE?oc=5",
+      "public_author": "StoneX",
+      "activity_signal": "Crude Oil Forecast: Could Renewed Strikes in Iran Take WTI Back to $90? - StoneX",
+      "intent_signal": "Matched public news query: crude oil trading WTI",
+      "activity_score": 70,
+      "compliance_status": "public_news_signal_no_contact_data",
+      "recommended_offer": "Gold, silver and oil CFD sample feed",
+      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
+    },
+    {
+      "lead_id": "RSS-2026-12-07-gold-silver-oil-wti-crude-oil-futures-drop-3-to-83-on-4th-week-of-inventory-builds-cme-g",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-05T03:47:58.000Z",
       "freshness_tier": "warm_72h",
       "lead_type": "Public News Intent Signal",
@@ -503,8 +579,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-gold-silver-oil-oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-ove",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-gold-silver-oil-oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-ove",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-04T22:32:39.000Z",
       "freshness_tier": "warm_72h",
       "lead_type": "Public News Intent Signal",
@@ -522,8 +598,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-gold-silver-oil-crude-oil-prices-today-what-s-driving-wti-and-what-investors-should-watc",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-gold-silver-oil-crude-oil-prices-today-what-s-driving-wti-and-what-investors-should-watc",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-04T14:24:45.000Z",
       "freshness_tier": "warm_72h",
       "lead_type": "Public News Intent Signal",
@@ -541,8 +617,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-gold-silver-oil-why-is-crude-oil-wti-futures-sliding-today-investing-com",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-gold-silver-oil-why-is-crude-oil-wti-futures-sliding-today-investing-com",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-04T12:43:09.000Z",
       "freshness_tier": "warm_72h",
       "lead_type": "Public News Intent Signal",
@@ -560,8 +636,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-gold-silver-oil-oil-falls-after-us-employment-declines-crude-inventories-build-cnbc",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-gold-silver-oil-oil-falls-after-us-employment-declines-crude-inventories-build-cnbc",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-04T08:49:59.000Z",
       "freshness_tier": "warm_72h",
       "lead_type": "Public News Intent Signal",
@@ -579,8 +655,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-gold-silver-oil-oil-prices-fall-as-brent-nears-90-and-wti-traders-watch-80-fxempire",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-gold-silver-oil-oil-prices-fall-as-brent-nears-90-and-wti-traders-watch-80-fxempire",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-04T15:38:22.000Z",
       "freshness_tier": "warm_72h",
       "lead_type": "Public News Intent Signal",
@@ -598,46 +674,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-crypto-futures-bitcoin-futures-cme-group",
-      "feed_date": "2026-12-06",
-      "last_seen_at": "2026-12-04T18:46:04.000Z",
-      "freshness_tier": "warm_72h",
-      "lead_type": "Public News Intent Signal",
-      "target_product": "Crypto Futures",
-      "market": "Global",
-      "language": "English",
-      "source_type": "Google News RSS public search",
-      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Db1M3SWg3WG9OOU9xZ1QwTjlKUDZvSVpVektnRnFTSXFvdXBmQm5lS2h5ODFwdWl2eFlQT0hRZWR1ZUxfdzFHVXhBZUNKRl9Semw3NG55S0lrUXFXNFR4eVZwdHFtLVZxU1NZeS1Va0RZNU0?oc=5",
-      "public_author": "CME Group",
-      "activity_signal": "Bitcoin Futures - CME Group",
-      "intent_signal": "Matched public news query: crypto futures trading",
-      "activity_score": 70,
-      "compliance_status": "public_news_signal_no_contact_data",
-      "recommended_offer": "Crypto futures demo and exchange affiliate offer",
-      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
-    },
-    {
-      "lead_id": "RSS-2026-12-06-crypto-futures-coinbase-launches-regulated-crypto-futures-in-canada-with-10x-leverage-c",
-      "feed_date": "2026-12-06",
-      "last_seen_at": "2026-12-03T23:02:36.000Z",
-      "freshness_tier": "warm_72h",
-      "lead_type": "Public News Intent Signal",
-      "target_product": "Crypto Futures",
-      "market": "Global",
-      "language": "English",
-      "source_type": "Google News RSS public search",
-      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM19rbjdfcFBJQnBTV3pJYmxDZU9Oa3hjRHViQkc1THhFVEZMeUx1Q25jOC1JSXB6cFNmS29nbnNXLTRnbmlDOEROT3hCNk9iMjR2RFBFNVVaN2pRWEp1ZHBFUVZOYXdGVy1Mc0NRWThtYlJ3cGFBVG1TQ3ZTc0Q3WURHVUhhdVRES29LbU9kLXdEWDBFVFNBUy1rSkFxRTNMZy1YY1hDbUVFN1RTdzI1NTJR?oc=5",
-      "public_author": "CoinMarketCap",
-      "activity_signal": "Coinbase Launches Regulated Crypto Futures in Canada With 10x Leverage - CoinMarketCap",
-      "intent_signal": "Matched public news query: crypto futures trading",
-      "activity_score": 70,
-      "compliance_status": "public_news_signal_no_contact_data",
-      "recommended_offer": "Crypto futures demo and exchange affiliate offer",
-      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
-    },
-    {
-      "lead_id": "RSS-2026-12-06-crypto-futures-cme-bitcoin-futures-notch-record-325-141-contracts-in-a-single-day-tradi",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-crypto-futures-cme-bitcoin-futures-notch-record-325-141-contracts-in-a-single-day-tradi",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-04T21:40:07.000Z",
       "freshness_tier": "warm_72h",
       "lead_type": "Public News Intent Signal",
@@ -655,8 +693,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-crypto-futures-why-is-bitcoin-dropping-14-fall-as-futures-selling-hits-bitcoin-foundati",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-crypto-futures-why-is-bitcoin-dropping-14-fall-as-futures-selling-hits-bitcoin-foundati",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-05T06:04:49.000Z",
       "freshness_tier": "warm_72h",
       "lead_type": "Public News Intent Signal",
@@ -674,8 +712,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-crypto-futures-binance-s-bitcoin-liquidation-share-hits-60-9-as-network-fees-surge-eigh",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-crypto-futures-binance-s-bitcoin-liquidation-share-hits-60-9-as-network-fees-surge-eigh",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-05T17:02:32.000Z",
       "freshness_tier": "warm_72h",
       "lead_type": "Public News Intent Signal",
@@ -693,8 +731,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-crypto-futures-trump-media-faces-bitcoin-liquidation-risk-on-200-million-loan-as-btc-ne",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-crypto-futures-trump-media-faces-bitcoin-liquidation-risk-on-200-million-loan-as-btc-ne",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-04T17:44:46.000Z",
       "freshness_tier": "warm_72h",
       "lead_type": "Public News Intent Signal",
@@ -712,8 +750,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-crypto-futures-crypto-collapse-wipes-out-200-billion-in-a-day-axios",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-crypto-futures-crypto-collapse-wipes-out-200-billion-in-a-day-axios",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-05T12:23:07.000Z",
       "freshness_tier": "warm_72h",
       "lead_type": "Public News Intent Signal",
@@ -731,8 +769,27 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-stocks-options-3-stocks-riding-the-shift-to-23-hour-us-market-trading-yahoo-finance",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-crypto-futures-crypto-liquidation-today-hits-3-91-billion-as-bitcoin-crashes-to-42k-tra",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-12-05T06:23:00.000Z",
+      "freshness_tier": "warm_72h",
+      "lead_type": "Public News Intent Signal",
+      "target_product": "Crypto Futures",
+      "market": "Global",
+      "language": "English",
+      "source_type": "Google News RSS public search",
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQkVJLVVHWm9zbVVqZHQ1Q19CcGtXaTJFYmwxSkZPOFIxZFhlSEpJWExEUUJUZDdmcDhLb2FJN3otYnUxekFuQlc0R1NHVXVJNjFkdmx6c2RYYjk0WnFmSjNkYlJVVjktNEo4RUFPbG5nTTR6ejhxbkE5Sk8xdno4bUJtYlBJSjJ6MW1wdXIzM3ZSVTM5VGlRUFY3cFI3c3dST2t6aWpjY3d2V2xESzY1a09NT2w4TWQ1aV81Qk5uS2lGakx0V3JV?oc=5",
+      "public_author": "TradingView",
+      "activity_signal": "Crypto Liquidation Today Hits $3.91 Billion as Bitcoin Crashes to $42K - TradingView",
+      "intent_signal": "Matched public news query: bitcoin liquidation",
+      "activity_score": 70,
+      "compliance_status": "public_news_signal_no_contact_data",
+      "recommended_offer": "Crypto futures demo and exchange affiliate offer",
+      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
+    },
+    {
+      "lead_id": "RSS-2026-12-07-stocks-options-3-stocks-riding-the-shift-to-23-hour-us-market-trading-yahoo-finance",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-04T15:14:34.000Z",
       "freshness_tier": "warm_72h",
       "lead_type": "Public News Intent Signal",
@@ -750,37 +807,18 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-stocks-options-what-the-major-shift-to-23-5-trading-this-sunday-means-for-you-and-your-",
-      "feed_date": "2026-12-06",
-      "last_seen_at": "2026-12-04T13:42:43.000Z",
+      "lead_id": "RSS-2026-12-07-stocks-options-ogcp-makes-notable-cross-below-critical-moving-average-nasdaq",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-12-04T21:15:00.000Z",
       "freshness_tier": "warm_72h",
       "lead_type": "Public News Intent Signal",
       "target_product": "Stocks / Options",
       "market": "Global",
       "language": "English",
       "source_type": "Google News RSS public search",
-      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUWRKNVVvOEcwbXBhMVBmNGNoSHNrUE5tWjFzUnlrc0FCbEVLamtyWFdOMjljT0hRbGtUdHpyX0FrWVdVdmhzcG11MVdVMV9pNmZEY2RtSV9QSkV4NzFDaHBnWGZqSWk0U2o5YzNENHhQSGVIcU5XdVZtNGZaRlBjZWR3SGN4WmF3WEppOGhpSk9GSGlS?oc=5",
-      "public_author": "Yahoo Finance",
-      "activity_signal": "What the Major Shift to 23/5 Trading This Sunday Means for You and Your Portfolio - Yahoo Finance",
-      "intent_signal": "Matched public news query: Nasdaq options trading",
-      "activity_score": 70,
-      "compliance_status": "public_news_signal_no_contact_data",
-      "recommended_offer": "Stock broker comparison and signup flow",
-      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
-    },
-    {
-      "lead_id": "RSS-2026-12-06-stocks-options-is-the-options-market-predicting-a-spike-in-turning-point-brands-stock-n",
-      "feed_date": "2026-12-06",
-      "last_seen_at": "2026-12-04T12:52:00.000Z",
-      "freshness_tier": "warm_72h",
-      "lead_type": "Public News Intent Signal",
-      "target_product": "Stocks / Options",
-      "market": "Global",
-      "language": "English",
-      "source_type": "Google News RSS public search",
-      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQjY1ei01aTlDU2d6V3h1Wm1NbzNWRWNLRWx3WUl2eFgyWDNxMjRTeTZBeU9LeGtzQnVyemRadTlWOUktdFcwYW54R1hWZjRJZGVCcjdOcU4yYmtfUTdtLV9Jdmpodlc0TTh1ZU5HWkgweVVrcWpRRmFaTTdWdnpYbk5aWlczVzVmX1hMWTFJWXRfNlpR?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlBkUkFZTGxxQk94Rkpia2xma1puTTNaQ2dWVmR5Q3ZlN2lCZFhER012d1ZwbDBPNGhLa2xqUmM0d2N5ZnM1NGxJMlNrRURhcEZoVWY4UlFkTGZGSG5yOERUeFdrWUQ0SWtPbUlvcXhVMG9MOGh0V29XLXdfVlQ3ME9nOE5Ed1dZVWJMLTYtMA?oc=5",
       "public_author": "Nasdaq",
-      "activity_signal": "Is the Options Market Predicting a Spike in Turning Point Brands Stock? - Nasdaq",
+      "activity_signal": "OGCP Makes Notable Cross Below Critical Moving Average - Nasdaq",
       "intent_signal": "Matched public news query: Nasdaq options trading",
       "activity_score": 70,
       "compliance_status": "public_news_signal_no_contact_data",
@@ -788,8 +826,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-affiliate-ib-hunter-horsley-bitcoin-and-crypto-community-seen-as-highly-active-and-en",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-affiliate-ib-hunter-horsley-bitcoin-and-crypto-community-seen-as-highly-active-and-en",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-04T04:30:12.000Z",
       "freshness_tier": "warm_72h",
       "lead_type": "Public News Intent Signal",
@@ -807,8 +845,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-fx-mt4-mt5-8-best-indices-trading-forex-brokers-for-2026-fxempire",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-fx-mt4-mt5-8-best-indices-trading-forex-brokers-for-2026-fxempire",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-03T08:00:00.000Z",
       "freshness_tier": "cooling_7d",
       "lead_type": "Public News Intent Signal",
@@ -826,8 +864,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-fx-mt4-mt5-best-metatrader-5-mt5-forex-brokers-in-december-2026-tradingpedia",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-fx-mt4-mt5-best-metatrader-5-mt5-forex-brokers-in-december-2026-tradingpedia",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-01T08:06:23.000Z",
       "freshness_tier": "cooling_7d",
       "lead_type": "Public News Intent Signal",
@@ -845,8 +883,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-fx-mt4-mt5-6-best-high-leverage-forex-brokers-for-2026-fxempire",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-fx-mt4-mt5-6-best-high-leverage-forex-brokers-for-2026-fxempire",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-02T08:00:00.000Z",
       "freshness_tier": "cooling_7d",
       "lead_type": "Public News Intent Signal",
@@ -864,8 +902,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-fx-mt4-mt5-eur-usd-eurusd-real-time-exchange-rate-trend-today-moomoo",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-fx-mt4-mt5-eur-usd-eurusd-real-time-exchange-rate-trend-today-moomoo",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-04T17:07:00.000Z",
       "freshness_tier": "warm_72h",
       "lead_type": "Public News Intent Signal",
@@ -883,8 +921,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-fx-mt4-mt5-eur-usd-forecast-fed-and-ecb-policy-divergence-pressures-the-euro-equiti",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-fx-mt4-mt5-eur-usd-forecast-fed-and-ecb-policy-divergence-pressures-the-euro-equiti",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-05T06:38:53.000Z",
       "freshness_tier": "warm_72h",
       "lead_type": "Public News Intent Signal",
@@ -902,8 +940,27 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-fx-mt4-mt5-eur-usd-trading-hours-best-times-to-trade-euro-dollar-ig",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-fx-mt4-mt5-eurusd-euro-sinks-to-20-month-low-as-dollar-strength-and-fiscal-woes-wei",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-12-01T07:07:00.000Z",
+      "freshness_tier": "cooling_7d",
+      "lead_type": "Public News Intent Signal",
+      "target_product": "FX",
+      "market": "Global",
+      "language": "English",
+      "source_type": "Google News RSS public search",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQV0hCSnM1VW1WbDRGUnhQMTFPYXpHcEtXTzFabjZNRU9XYVBXY0FLN1dNNmVURlB0SmtxZENlMklxTm1DVllmdWw4UVVFVEZCckdnV096RWVpdHQzSk01U09mRjRBR2hoQ1VSTWRoYTRPWVhWWmlTcWJNckdNVGl6TUdJNGl6NWYweXNua052MXlqUDFKUmlQZHlmSnRDUTY4SVJYN2xMWUc2Y25Uc1hMdjFBRER4THFKQzJqY29iYkV3akVjcXdHazdsSzctYVpYcFE?oc=5",
+      "public_author": "TradingView",
+      "activity_signal": "EURUSD: Euro Sinks to 20-Month Low as Dollar Strength and Fiscal Woes Weigh - TradingView",
+      "intent_signal": "Matched public news query: EURUSD trading",
+      "activity_score": 62,
+      "compliance_status": "public_news_signal_no_contact_data",
+      "recommended_offer": "MT5 demo account onboarding",
+      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
+    },
+    {
+      "lead_id": "RSS-2026-12-07-fx-mt4-mt5-eur-usd-trading-hours-best-times-to-trade-euro-dollar-ig",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-11-30T17:09:18.000Z",
       "freshness_tier": "cooling_7d",
       "lead_type": "Public News Intent Signal",
@@ -921,8 +978,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-fx-mt4-mt5-11-best-cfd-brokers-and-trading-platforms-for-2026-fxempire",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-fx-mt4-mt5-11-best-cfd-brokers-and-trading-platforms-for-2026-fxempire",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-03T08:00:00.000Z",
       "freshness_tier": "cooling_7d",
       "lead_type": "Public News Intent Signal",
@@ -940,8 +997,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-fx-mt4-mt5-forex-brokers-with-raw-spread-accounts-in-december-2026-tradingpedia",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-fx-mt4-mt5-forex-brokers-with-raw-spread-accounts-in-december-2026-tradingpedia",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-01T08:05:56.000Z",
       "freshness_tier": "cooling_7d",
       "lead_type": "Public News Intent Signal",
@@ -959,8 +1016,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-fx-mt4-mt5-7-best-forex-brokers-for-scalping-2026-edition-fxempire",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-fx-mt4-mt5-7-best-forex-brokers-for-scalping-2026-edition-fxempire",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-02T08:00:00.000Z",
       "freshness_tier": "cooling_7d",
       "lead_type": "Public News Intent Signal",
@@ -978,56 +1035,18 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-gold-silver-oil-gold-xau-usd-price-forecast-pullback-tests-breakout-as-bottoming-pattern",
-      "feed_date": "2026-12-06",
-      "last_seen_at": "2026-12-02T06:03:00.000Z",
-      "freshness_tier": "cooling_7d",
-      "lead_type": "Public News Intent Signal",
-      "target_product": "Metals / Energy CFD",
-      "market": "Global",
-      "language": "English",
-      "source_type": "Google News RSS public search",
-      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTG42cEhKZGVkVHR5T05vOERBSnVQUjVzV0ZIOGNLcmVnM2JEUmR2VVF0WjA2eWRYb2pLbmhFMk5ScXpsMmhQbjVYOEMxTEF1UTZQeWFlaXlMLUQxR0wtdk9vckFuUF9rVGtFN0k0Y01iMEZUT0Y2bHFQMWxGbE1hNkVCR2FTTWRIYlR4UXQyNjVoUmt6TTd4VDB0anBHN0ozX3k1ampOTmh4Wk1qYlJRVzdvdVFVeTRldFM5UktCaVRPVEQyaENZZkJSOUo?oc=5",
-      "public_author": "FXEmpire",
-      "activity_signal": "Gold (XAU/USD) Price Forecast: Pullback Tests Breakout as Bottoming Pattern Develops - FXEmpire",
-      "intent_signal": "Matched public news query: gold trading XAUUSD",
-      "activity_score": 62,
-      "compliance_status": "public_news_signal_no_contact_data",
-      "recommended_offer": "Gold, silver and oil CFD sample feed",
-      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
-    },
-    {
-      "lead_id": "RSS-2026-12-06-gold-silver-oil-wti-crude-oil-settles-at-86-99-as-traders-eye-the-100-and-200-day-moving",
-      "feed_date": "2026-12-06",
-      "last_seen_at": "2026-12-02T19:37:47.000Z",
-      "freshness_tier": "cooling_7d",
-      "lead_type": "Public News Intent Signal",
-      "target_product": "Metals / Energy CFD",
-      "market": "Global",
-      "language": "English",
-      "source_type": "Google News RSS public search",
-      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWVpyQU03dDk5aG0zNEhuMmMyZzdTeHpfTDhVNmtGVWU3c0VOUDNXX0hyX29ybERXOVlmQklhaDhNcUtNOUdBRzNUdWo3WHZaMGpwUHZMU2xncWxDaFk0aGNkSElEV3l5WTVwci1jcFM4TVAtSXFYZ0dzNnV5ekRaczhmZ2FYbUt5b1FLZUtPbzQ3b3hQX1ExWVZLRTZMeUNBYTVXV2hSdGVIaXNkUTIyRHdKVm9CUlRxOGRwaQ?oc=5",
-      "public_author": "investingLive",
-      "activity_signal": "WTI crude oil settles at $86.99 as traders eye the 100- and 200-day moving averages - investingLive",
-      "intent_signal": "Matched public news query: crude oil trading WTI",
-      "activity_score": 62,
-      "compliance_status": "public_news_signal_no_contact_data",
-      "recommended_offer": "Gold, silver and oil CFD sample feed",
-      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
-    },
-    {
-      "lead_id": "RSS-2026-12-06-crypto-futures-one-offshore-exchange-drove-70-of-bitcoin-futures-open-interest-rise-as-",
-      "feed_date": "2026-12-06",
-      "last_seen_at": "2026-12-03T15:02:23.000Z",
+      "lead_id": "RSS-2026-12-07-crypto-futures-coinbase-launches-regulated-crypto-futures-in-canada-with-10x-leverage-c",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-12-03T23:02:36.000Z",
       "freshness_tier": "cooling_7d",
       "lead_type": "Public News Intent Signal",
       "target_product": "Crypto Futures",
       "market": "Global",
       "language": "English",
       "source_type": "Google News RSS public search",
-      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcHFuYUhVb0F4WEVZckN2WG02OXNGRGU2WGIzZUJ4WnhKZ2NHR2I2dnlSMFozaEE4dTZYVDcxYXpxdGhSOERNX1RlU1oyOVg3V2xZX3psU3NscDhjbzJGejF4eGhaSVlsTUVZa01VZHBNWmhtNjNCT0J2Q1F5X3pUaGxJLTBPLU8wa2JoMHlKM0llSU5udjdwTk5ZZmFZdkpoWF9tQmJQdHVHbGM?oc=5",
-      "public_author": "PrimeXBT",
-      "activity_signal": "One offshore exchange drove 70% of Bitcoin futures open interest rise as CME hits lowest level since October 2023 - PrimeXBT",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM19rbjdfcFBJQnBTV3pJYmxDZU9Oa3hjRHViQkc1THhFVEZMeUx1Q25jOC1JSXB6cFNmS29nbnNXLTRnbmlDOEROT3hCNk9iMjR2RFBFNVVaN2pRWEp1ZHBFUVZOYXdGVy1Mc0NRWThtYlJ3cGFBVG1TQ3ZTc0Q3WURHVUhhdVRES29LbU9kLXdEWDBFVFNBUy1rSkFxRTNMZy1YY1hDbUVFN1RTdzI1NTJR?oc=5",
+      "public_author": "CoinMarketCap",
+      "activity_signal": "Coinbase Launches Regulated Crypto Futures in Canada With 10x Leverage - CoinMarketCap",
       "intent_signal": "Matched public news query: crypto futures trading",
       "activity_score": 62,
       "compliance_status": "public_news_signal_no_contact_data",
@@ -1035,8 +1054,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-crypto-futures-cme-group-s-weekend-crypto-futures-hit-7-8-billion-across-27-weekends-cr",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-crypto-futures-cme-group-s-weekend-crypto-futures-hit-7-8-billion-across-27-weekends-cr",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-03T16:54:57.000Z",
       "freshness_tier": "cooling_7d",
       "lead_type": "Public News Intent Signal",
@@ -1054,27 +1073,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-crypto-futures-cftc-names-coinbase-goldman-cme-and-crypto-firms-for-dec-15-24-7-trading",
-      "feed_date": "2026-12-06",
-      "last_seen_at": "2026-12-02T08:44:15.000Z",
-      "freshness_tier": "cooling_7d",
-      "lead_type": "Public News Intent Signal",
-      "target_product": "Crypto Futures",
-      "market": "Global",
-      "language": "English",
-      "source_type": "Google News RSS public search",
-      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSmJ6aWZ4a1BHQVN1eGhpanB2RDZqNkFSUXotQ0Y4NmhxQUgzc3YyV2lqeEZRX3NUYWtqU1QyVTBfVUxKcGdlMzMyeUJSMFhqMHBuWW1GQ25oVVV2VjVDWEdNZGp1bWltMjdrUU9vOV9OQUswMTRyUUVTTVJONDltNlNCU1QtcTl1aFJoV09lc3p6WVh3dFJOOURTMG0?oc=5",
-      "public_author": "Yahoo Finance",
-      "activity_signal": "CFTC names Coinbase, Goldman, CME and crypto firms for Dec. 15 24/7 trading roundtable - Yahoo Finance",
-      "intent_signal": "Matched public news query: crypto futures trading",
-      "activity_score": 62,
-      "compliance_status": "public_news_signal_no_contact_data",
-      "recommended_offer": "Crypto futures demo and exchange affiliate offer",
-      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
-    },
-    {
-      "lead_id": "RSS-2026-12-06-crypto-futures-btc-news-bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-200-",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-crypto-futures-btc-news-bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-200-",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-04T20:22:40.000Z",
       "freshness_tier": "warm_72h",
       "lead_type": "Public News Intent Signal",
@@ -1092,27 +1092,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-crypto-futures-bitcoin-sell-off-tests-trump-media-s-new-200-million-loan-cnbc",
-      "feed_date": "2026-12-06",
-      "last_seen_at": "2026-12-04T11:52:59.000Z",
-      "freshness_tier": "warm_72h",
-      "lead_type": "Public News Intent Signal",
-      "target_product": "Crypto Futures",
-      "market": "Global",
-      "language": "English",
-      "source_type": "Google News RSS public search",
-      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdW1Ua0FSM1pNMVo1eUNMc05RTWEtQUo0OTl4OFRQdjRCXzBmUWtuQ3pyZHpYZWZWZlJTT3dFenkyTDc2MlpJWGpsSDNndUNmU1NVWEx0c01ENWNxckExUGlQTjVVVEJWZG1fWlg1aEl1QjRjTHFqRmJwcjNPMXlMYVNQa2tkSmpxQ1hEdklXcUFzS1RMVmdJ0gGcAUFVX3lxTE5fSmhMcFBHYnpKZ1ozVDd0YmRzNzE2bmZBempsWFRQdXJRZUhMc1ExMmJqT3pXSGtqck1MZnA2WnBFck1LVHN3TFBwSHF1M1FkRE5qY3N5RHRNMngzbFEtMlE5elBTZXhuN3haVUJjZ1BGUDhOT2RNY19vNjRZUkNyNDlWXzlwdmRWZERwVVM5WDRYa191Q3Z3ZzVFTA?oc=5",
-      "public_author": "CNBC",
-      "activity_signal": "Bitcoin sell-off tests Trump Media’s new $200 million loan - CNBC",
-      "intent_signal": "Matched public news query: bitcoin liquidation",
-      "activity_score": 62,
-      "compliance_status": "public_news_signal_no_contact_data",
-      "recommended_offer": "Crypto futures demo and exchange affiliate offer",
-      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
-    },
-    {
-      "lead_id": "RSS-2026-12-06-crypto-futures-trump-media-could-get-rekt-as-bitcoin-breaches-estimated-loan-liquidatio",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-crypto-futures-trump-media-could-get-rekt-as-bitcoin-breaches-estimated-loan-liquidatio",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-04T22:06:02.000Z",
       "freshness_tier": "warm_72h",
       "lead_type": "Public News Intent Signal",
@@ -1130,8 +1111,27 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-crypto-futures-bitcoin-plunge-puts-trump-media-s-200-million-loan-in-focus-bloomberg",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-crypto-futures-bitcoin-sell-off-tests-trump-media-s-new-200-million-loan-cnbc",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-12-04T11:52:59.000Z",
+      "freshness_tier": "warm_72h",
+      "lead_type": "Public News Intent Signal",
+      "target_product": "Crypto Futures",
+      "market": "Global",
+      "language": "English",
+      "source_type": "Google News RSS public search",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdW1Ua0FSM1pNMVo1eUNMc05RTWEtQUo0OTl4OFRQdjRCXzBmUWtuQ3pyZHpYZWZWZlJTT3dFenkyTDc2MlpJWGpsSDNndUNmU1NVWEx0c01ENWNxckExUGlQTjVVVEJWZG1fWlg1aEl1QjRjTHFqRmJwcjNPMXlMYVNQa2tkSmpxQ1hEdklXcUFzS1RMVmdJ0gGcAUFVX3lxTE5fSmhMcFBHYnpKZ1ozVDd0YmRzNzE2bmZBempsWFRQdXJRZUhMc1ExMmJqT3pXSGtqck1MZnA2WnBFck1LVHN3TFBwSHF1M1FkRE5qY3N5RHRNMngzbFEtMlE5elBTZXhuN3haVUJjZ1BGUDhOT2RNY19vNjRZUkNyNDlWXzlwdmRWZERwVVM5WDRYa191Q3Z3ZzVFTA?oc=5",
+      "public_author": "CNBC",
+      "activity_signal": "Bitcoin sell-off tests Trump Media’s new $200 million loan - CNBC",
+      "intent_signal": "Matched public news query: bitcoin liquidation",
+      "activity_score": 62,
+      "compliance_status": "public_news_signal_no_contact_data",
+      "recommended_offer": "Crypto futures demo and exchange affiliate offer",
+      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
+    },
+    {
+      "lead_id": "RSS-2026-12-07-crypto-futures-bitcoin-plunge-puts-trump-media-s-200-million-loan-in-focus-bloomberg",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-04T21:53:34.000Z",
       "freshness_tier": "warm_72h",
       "lead_type": "Public News Intent Signal",
@@ -1149,8 +1149,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-stocks-options-8-best-stock-trading-apps-of-december-2026-aol-com",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-stocks-options-8-best-stock-trading-apps-of-december-2026-aol-com",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-01T15:33:24.000Z",
       "freshness_tier": "cooling_7d",
       "lead_type": "Public News Intent Signal",
@@ -1168,8 +1168,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-stocks-options-best-investment-trading-apps-for-the-uk-in-2026-forbes",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-stocks-options-best-investment-trading-apps-for-the-uk-in-2026-forbes",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-01T23:18:00.000Z",
       "freshness_tier": "cooling_7d",
       "lead_type": "Public News Intent Signal",
@@ -1187,8 +1187,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-stocks-options-dflow-s-new-api-opens-tokenized-stock-trading-to-six-solana-apps-dealroo",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-stocks-options-dflow-s-new-api-opens-tokenized-stock-trading-to-six-solana-apps-dealroo",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-01T15:39:48.000Z",
       "freshness_tier": "cooling_7d",
       "lead_type": "Public News Intent Signal",
@@ -1206,8 +1206,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-stocks-options-gemini-launches-0-stock-trading-in-push-for-super-app-coinmarketcap",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-stocks-options-gemini-launches-0-stock-trading-in-push-for-super-app-coinmarketcap",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-02T02:45:09.000Z",
       "freshness_tier": "cooling_7d",
       "lead_type": "Public News Intent Signal",
@@ -1225,27 +1225,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-stocks-options-e-mini-nasdaq-100-futures-overview-cme-group",
-      "feed_date": "2026-12-06",
-      "last_seen_at": "2026-12-03T08:00:00.000Z",
-      "freshness_tier": "cooling_7d",
-      "lead_type": "Public News Intent Signal",
-      "target_product": "Stocks / Options",
-      "market": "Global",
-      "language": "English",
-      "source_type": "Google News RSS public search",
-      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9INWpoQUV1eVdIb2NTb09PcGhONVdRZjlfQUxwV3ByMUFkUGxjYlBHSi1NaDhqS0FjVGVpT0o5TjlqN1ZQN0g3ZDBFMW9qMk9WWGxsRURPRkY0SUNiQlFVZkhCMGtJbU1YMjlEblZYeXkxWW43NVNmTkNORQ?oc=5",
-      "public_author": "CME Group",
-      "activity_signal": "E-mini Nasdaq-100 Futures Overview - CME Group",
-      "intent_signal": "Matched public news query: Nasdaq options trading",
-      "activity_score": 62,
-      "compliance_status": "public_news_signal_no_contact_data",
-      "recommended_offer": "Stock broker comparison and signup flow",
-      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
-    },
-    {
-      "lead_id": "RSS-2026-12-06-stocks-options-do-options-traders-know-something-about-asml-stock-we-don-t-nasdaq",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-stocks-options-do-options-traders-know-something-about-asml-stock-we-don-t-nasdaq",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-02T12:50:00.000Z",
       "freshness_tier": "cooling_7d",
       "lead_type": "Public News Intent Signal",
@@ -1263,8 +1244,27 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-stocks-options-s-p-500-nasdaq-gain-on-support-from-revival-in-ai-trade-amd-nvda-tsla-cb",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-stocks-options-ry-february-2027-options-begin-trading-nasdaq",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-12-01T15:41:00.000Z",
+      "freshness_tier": "cooling_7d",
+      "lead_type": "Public News Intent Signal",
+      "target_product": "Stocks / Options",
+      "market": "Global",
+      "language": "English",
+      "source_type": "Google News RSS public search",
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE83RXFqU1JYZWhVaVBRVzZLYm5lemhPYU1ZYm5Zai1rRWdMSEVlREFNZ1Y0S2ZFMTRfM1drN0xDLW5LWkFfT1E5NmxmanZyNXRlWk9ua3JBMFdZUURXd0hsWEp4NlAxX1IxdzNDN0twUWNOcFBRNG9EcDJB?oc=5",
+      "public_author": "Nasdaq",
+      "activity_signal": "RY February 2027 Options Begin Trading - Nasdaq",
+      "intent_signal": "Matched public news query: Nasdaq options trading",
+      "activity_score": 62,
+      "compliance_status": "public_news_signal_no_contact_data",
+      "recommended_offer": "Stock broker comparison and signup flow",
+      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
+    },
+    {
+      "lead_id": "RSS-2026-12-07-stocks-options-s-p-500-nasdaq-gain-on-support-from-revival-in-ai-trade-amd-nvda-tsla-cb",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-01T22:54:47.000Z",
       "freshness_tier": "cooling_7d",
       "lead_type": "Public News Intent Signal",
@@ -1282,27 +1282,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-affiliate-ib-eto-markets-expands-trader-education-resources-to-support-traders-at-eve",
-      "feed_date": "2026-12-06",
-      "last_seen_at": "2026-12-03T14:27:19.000Z",
-      "freshness_tier": "cooling_7d",
-      "lead_type": "Public News Intent Signal",
-      "target_product": "Affiliate / IB",
-      "market": "Global",
-      "language": "English",
-      "source_type": "Google News RSS public search",
-      "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRll6dm1ETXhQc29kU0pRVEI0bTVFcWNHRXdfcng2MUg0MWM0S0pOVGlkc2ttaWJjcnVGOExrQms2WmZ2LS01eW42dnJLYjBCbjRwTjhzRVFKRjE0dmYtakRhNkM0WDhZOUxDQ0V2UENidmNTUlNWQzVnMkNwTS1Fa3hzMWJnZ1Boa3R1R2hVSjlLLTZwUVE5QzgtZVk0WDJxbW9qZmJtaVN4TlNsbFZCN2gwVHFlQ1lHalUwelRWNEQ2RFRYOTBMMk00VVA2WTBlLUFnSS1mTmFaT2dZMk1HTmZOazhOTFRx?oc=5",
-      "public_author": "TradingView",
-      "activity_signal": "ETO Markets Expands Trader Education Resources to Support Traders at Every Experience Level - TradingView",
-      "intent_signal": "Matched public news query: forex trading educator",
-      "activity_score": 62,
-      "compliance_status": "public_news_signal_no_contact_data",
-      "recommended_offer": "IB and affiliate partnership proposal",
-      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
-    },
-    {
-      "lead_id": "RSS-2026-12-06-affiliate-ib-start-trading-cfds-on-fx-indices-commodities-forex-com-au-forex-com",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-affiliate-ib-start-trading-cfds-on-fx-indices-commodities-forex-com-au-forex-com",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-03T16:35:00.000Z",
       "freshness_tier": "cooling_7d",
       "lead_type": "Public News Intent Signal",
@@ -1320,8 +1301,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-affiliate-ib-bdag-community-establishes-independent-blockchain-operations-and-complet",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-affiliate-ib-bdag-community-establishes-independent-blockchain-operations-and-complet",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-02T19:25:21.000Z",
       "freshness_tier": "cooling_7d",
       "lead_type": "Public News Intent Signal",
@@ -1339,8 +1320,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-affiliate-ib-best-crypto-trading-signals-telegram-groups-to-join-in-2026-cryptoninjas",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-affiliate-ib-best-crypto-trading-signals-telegram-groups-to-join-in-2026-cryptoninjas",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-01T12:42:16.000Z",
       "freshness_tier": "cooling_7d",
       "lead_type": "Public News Intent Signal",
@@ -1358,8 +1339,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-affiliate-ib-indigo-shares-fall-2-as-adani-group-signals-interest-in-airline-business",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-affiliate-ib-indigo-shares-fall-2-as-adani-group-signals-interest-in-airline-business",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-01T17:38:57.000Z",
       "freshness_tier": "cooling_7d",
       "lead_type": "Public News Intent Signal",
@@ -1377,8 +1358,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-fx-mt4-mt5-the-platform-wars-why-leading-forex-brokers-are-abandoning-legacy-tech-f",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-fx-mt4-mt5-the-platform-wars-why-leading-forex-brokers-are-abandoning-legacy-tech-f",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-07-13T07:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -1396,8 +1377,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-fx-mt4-mt5-what-is-mt5-a-beginner-s-guide-to-metatrader-5-trading-tradingview",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-fx-mt4-mt5-what-is-mt5-a-beginner-s-guide-to-metatrader-5-trading-tradingview",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-01-16T08:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -1415,8 +1396,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-fx-mt4-mt5-velaris-markets-provides-mt5-trading-with-flexible-deposits-and-low-spre",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-fx-mt4-mt5-velaris-markets-provides-mt5-trading-with-flexible-deposits-and-low-spre",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-10-28T07:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -1434,8 +1415,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-fx-mt4-mt5-the-8-best-forex-brokers-in-the-usa-cbs-news",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-fx-mt4-mt5-the-8-best-forex-brokers-in-the-usa-cbs-news",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-02-20T08:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -1453,8 +1434,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-fx-mt4-mt5-7-best-metatrader-5-mt5-brokers-in-2026-cryptoninjas",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-fx-mt4-mt5-7-best-metatrader-5-mt5-brokers-in-2026-cryptoninjas",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-11-06T08:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -1472,8 +1453,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-fx-mt4-mt5-live-eurusd-day-trading-nov-17-no-trades-i-explain-and-discuss-the-real-",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-fx-mt4-mt5-live-eurusd-day-trading-nov-17-no-trades-i-explain-and-discuss-the-real-",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-11-17T08:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -1491,8 +1472,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-fx-mt4-mt5-eurusd-day-trading-nov-16-a-day-of-patience-1-56r-trade-that-swing",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-fx-mt4-mt5-eurusd-day-trading-nov-16-a-day-of-patience-1-56r-trade-that-swing",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-11-16T08:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -1510,8 +1491,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-fx-mt4-mt5-7-best-lowest-spread-forex-brokers-for-2026-fxempire",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-fx-mt4-mt5-7-best-lowest-spread-forex-brokers-for-2026-fxempire",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-11-16T08:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -1529,8 +1510,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-fx-mt4-mt5-best-low-spread-forex-brokers-in-australia-2026-compare-spreads-fees-tra",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-fx-mt4-mt5-best-low-spread-forex-brokers-in-australia-2026-compare-spreads-fees-tra",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-08-13T07:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -1548,8 +1529,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-fx-mt4-mt5-8-best-low-spread-forex-brokers-in-2026-fees-compared-markets-com",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-fx-mt4-mt5-8-best-low-spread-forex-brokers-in-2026-fees-compared-markets-com",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-08-10T07:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -1567,8 +1548,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-gold-silver-oil-gold-outlook-seasonal-tailwind-offers-hope-with-xau-usd-below-4-000-ston",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-gold-silver-oil-gold-outlook-seasonal-tailwind-offers-hope-with-xau-usd-below-4-000-ston",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-11-13T08:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -1586,8 +1567,65 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-crypto-futures-coindcx-curbs-crypto-futures-trading-as-binance-incident-disrupts-liquid",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-gold-silver-oil-silver-forecast-xag-usd-holds-trading-range-support-near-51-00-fxstreet",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-11-12T08:00:00.000Z",
+      "freshness_tier": "stale",
+      "lead_type": "Public News Intent Signal",
+      "target_product": "Metals / Energy CFD",
+      "market": "Global",
+      "language": "English",
+      "source_type": "Google News RSS public search",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNmNjamtFVkV3MnBCRkFYWXBfQjdkTmFQV1BzaFFRMkFEUHRvMnRHTEFJVkI5M1dfUl9RMU9jMWZTT3J0UVI5bXZJZnBOYTBlRGVWaXZCc0VrUDM3Sll4blJNcWI3S1FrZTVlNlNvaXIzcVlRejZDYkxoLTBWaWd5YUxzUGp3a2FCWlVSVXF4Z2htMWxXZTZuMmRwNVJ0cVNVSVJPRFNQMHJ1VXZoSHo3LUVSWUNod2l1VFlOYzBMbms?oc=5",
+      "public_author": "FXStreet",
+      "activity_signal": "Silver Forecast: XAG/USD holds trading range support near $51.00 - FXStreet",
+      "intent_signal": "Matched public news query: silver trading XAGUSD",
+      "activity_score": 56,
+      "compliance_status": "public_news_signal_no_contact_data",
+      "recommended_offer": "Gold, silver and oil CFD sample feed",
+      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
+    },
+    {
+      "lead_id": "RSS-2026-12-07-gold-silver-oil-xag-usd-silver-tops-70-for-first-time-in-10-weeks-can-the-breakout-hold-",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-08-28T07:00:00.000Z",
+      "freshness_tier": "stale",
+      "lead_type": "Public News Intent Signal",
+      "target_product": "Metals / Energy CFD",
+      "market": "Global",
+      "language": "English",
+      "source_type": "Google News RSS public search",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeHR5NU9BcllmR0dXTGlrWXh5Zmx3VUU4SnNoS0JreU1acXFVN3hBdGIxTV9RS0RMVk9NY3ljTTktNlhxMGYtV052M3FmUnR0dF9vZERsVGdyNEM5SDdDbmllLWRfdkIzRDdmWkg5VmdVOWlWYUlObnR4bHJ3OTdSTlBYM3ZRVlRHQTBGQUVxOEJZUXlMREJJQUdteF9iR2JRNktyLUVZTVZzQzRQN2N2cWVHWFVrVVhHWE9WZHNmU2pvM0oxeEpZUGxNRUxmUQ?oc=5",
+      "public_author": "TradingView",
+      "activity_signal": "XAG/USD: Silver Tops $70 for First Time in 10 Weeks. Can the Breakout Hold? - TradingView",
+      "intent_signal": "Matched public news query: silver trading XAGUSD",
+      "activity_score": 56,
+      "compliance_status": "public_news_signal_no_contact_data",
+      "recommended_offer": "Gold, silver and oil CFD sample feed",
+      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
+    },
+    {
+      "lead_id": "RSS-2026-12-07-crypto-futures-nasdaq-cme-crypto-index-futures-cme-group",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-11-29T00:00:00.000Z",
+      "freshness_tier": "stale",
+      "lead_type": "Public News Intent Signal",
+      "target_product": "Crypto Futures",
+      "market": "Global",
+      "language": "English",
+      "source_type": "Google News RSS public search",
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOGlmajRBc0JrNW1RTTN2Q1dZLWRfTnpIM0swUjNPSi1RUGZFRzlQbUZpeXQ0WlYzSGJmWkw0VW1YTmVYblVULWtHUVQwOFRXODAzQ1ZnUkVfdVhaVVlCVlhOb2NnWW9TTlhZWTRPMnJjRXRUQlozdXBJbWUzSW81N1ZYRVh4aXUx?oc=5",
+      "public_author": "CME Group",
+      "activity_signal": "Nasdaq CME Crypto Index Futures - CME Group",
+      "intent_signal": "Matched public news query: crypto futures trading",
+      "activity_score": 56,
+      "compliance_status": "public_news_signal_no_contact_data",
+      "recommended_offer": "Crypto futures demo and exchange affiliate offer",
+      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
+    },
+    {
+      "lead_id": "RSS-2026-12-07-crypto-futures-coindcx-curbs-crypto-futures-trading-as-binance-incident-disrupts-liquid",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-10-30T07:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -1605,8 +1643,27 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-crypto-futures-trump-administration-s-embrace-of-perp-futures-sets-off-risk-alarms-for-",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-crypto-futures-charles-schwab-unveils-24-7-crypto-futures-trading-yahoo-finance",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-06-02T07:00:00.000Z",
+      "freshness_tier": "stale",
+      "lead_type": "Public News Intent Signal",
+      "target_product": "Crypto Futures",
+      "market": "Global",
+      "language": "English",
+      "source_type": "Google News RSS public search",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ0ZDMXk1SzdJdHFuLXdSNHFhRjZ0OGtwSGwzd1kyUXJVQS01SmFJZXk5MUNpVWwzS0piQ2JMWmhpc3lYdFI0UEJJSU1oSHZoQmVnOGdNWVZPSFdiZV9wRFU5RzQ3VlpDYThvUW9WcTBUaVoxMGxKZVZNZ2FwYnNsM3NyR0FGU3NMRXJlLVFNT2trazE1dnVV?oc=5",
+      "public_author": "Yahoo Finance",
+      "activity_signal": "Charles Schwab Unveils 24/7 Crypto Futures Trading - Yahoo Finance",
+      "intent_signal": "Matched public news query: crypto futures trading",
+      "activity_score": 56,
+      "compliance_status": "public_news_signal_no_contact_data",
+      "recommended_offer": "Crypto futures demo and exchange affiliate offer",
+      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
+    },
+    {
+      "lead_id": "RSS-2026-12-07-crypto-futures-trump-administration-s-embrace-of-perp-futures-sets-off-risk-alarms-for-",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-11-09T08:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -1624,8 +1681,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-crypto-futures-decentralized-exchange-grvt-looks-to-makes-commodity-trading-more-predic",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-crypto-futures-decentralized-exchange-grvt-looks-to-makes-commodity-trading-more-predic",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-11-17T08:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -1643,8 +1700,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-crypto-futures-unusual-oil-trades-detected-on-buzzy-offshore-crypto-exchange-bloomberg-",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-crypto-futures-unusual-oil-trades-detected-on-buzzy-offshore-crypto-exchange-bloomberg-",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-10-28T07:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -1662,8 +1719,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-crypto-futures-wall-street-s-existential-crisis-over-perpetual-futures-the-24-7-securit",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-crypto-futures-wall-street-s-existential-crisis-over-perpetual-futures-the-24-7-securit",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-08-21T07:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -1681,8 +1738,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-crypto-futures-nonstop-trading-loads-of-leverage-how-perp-futures-are-shaking-up-wall-s",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-crypto-futures-nonstop-trading-loads-of-leverage-how-perp-futures-are-shaking-up-wall-s",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-06-22T07:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -1700,8 +1757,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-stocks-options-best-free-stock-trading-apps-our-7-top-picks-of-2026-the-motley-fool",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-stocks-options-best-free-stock-trading-apps-our-7-top-picks-of-2026-the-motley-fool",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-10-23T07:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -1719,8 +1776,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-stocks-options-best-day-trading-apps-for-2026-smartasset",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-stocks-options-best-day-trading-apps-for-2026-smartasset",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-10-22T07:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -1738,8 +1795,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-stocks-options-stock-trading-app-revenue-and-usage-statistics-2026-business-of-apps",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-stocks-options-stock-trading-app-revenue-and-usage-statistics-2026-business-of-apps",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-09-17T07:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -1757,8 +1814,27 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-stocks-options-tokenzied-nvidia-and-tesla-are-becoming-trending-crypto-trades-tesla-nas",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-stocks-options-nyse-just-extended-options-trading-hours-it-s-only-the-beginning-wsj",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-10-21T07:00:00.000Z",
+      "freshness_tier": "stale",
+      "lead_type": "Public News Intent Signal",
+      "target_product": "Stocks / Options",
+      "market": "Global",
+      "language": "English",
+      "source_type": "Google News RSS public search",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMGpzbUoybGs0UGo0Ty1rd2ZhZHZiNURLelRXVHRLT2RVMnc1djlhSHdQRk13MFFFZllPeUZiMWk4V1NmeFJKTEZZclBNZUZJa1pZYWVrYmU3RDBYSGkwV3VhbFl0ZDFxb3NIVUlCbkk5MnVoSy16bGpDZEZXT05nMXNWTnhPOEZIbkltNFhxczRXTUNmaXRMb05paWNxa3BsMENIQ0QtQTJmTlE?oc=5",
+      "public_author": "WSJ",
+      "activity_signal": "NYSE Just Extended Options Trading Hours. It’s Only the Beginning. - WSJ",
+      "intent_signal": "Matched public news query: Nasdaq options trading",
+      "activity_score": 56,
+      "compliance_status": "public_news_signal_no_contact_data",
+      "recommended_offer": "Stock broker comparison and signup flow",
+      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
+    },
+    {
+      "lead_id": "RSS-2026-12-07-stocks-options-tokenzied-nvidia-and-tesla-are-becoming-trending-crypto-trades-tesla-nas",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-09-07T07:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -1776,8 +1852,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-stocks-options-options-for-nvda-tsla-amd-and-more-are-now-tradable-pre-market-extended-",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-stocks-options-options-for-nvda-tsla-amd-and-more-are-now-tradable-pre-market-extended-",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-08-09T07:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -1795,8 +1871,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-affiliate-ib-currency-trading-guide-master-forex-markets-with-confidence-investopedia",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-affiliate-ib-currency-trading-guide-master-forex-markets-with-confidence-investopedia",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-09-08T07:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -1814,8 +1890,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-affiliate-ib-africa-forex-trading-expo-2026-set-to-transform-kenya-s-growing-forex-se",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-affiliate-ib-africa-forex-trading-expo-2026-set-to-transform-kenya-s-growing-forex-se",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-01-30T08:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -1833,8 +1909,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-affiliate-ib-pain-in-forex-trading-was-never-the-teacher-but-the-structure-business-d",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-affiliate-ib-pain-in-forex-trading-was-never-the-teacher-but-the-structure-business-d",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-06-12T07:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -1852,8 +1928,27 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-affiliate-ib-habby-forex-builds-trading-brand-on-education-and-entrepreneurship-thisd",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-affiliate-ib-education-mastering-one-pair-why-less-is-more-in-forex-for-pepperstone-g",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-01-21T08:00:00.000Z",
+      "freshness_tier": "stale",
+      "lead_type": "Public News Intent Signal",
+      "target_product": "Affiliate / IB",
+      "market": "Global",
+      "language": "English",
+      "source_type": "Google News RSS public search",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPalZUU19fNFE4ZWtVTXROcjhQZmQ5Y0l0Ulh4dXh4cE53LWNyUUcxNU5TZFBOeG1mX1hFdkVfak5vRVpWeDg5YzVZQ0F0NUhuMHFMRXZRdm0yaVhBUWZkYXJwclFvdnowckFBOVdnalZzeDNyRVE4cEdEdjNseGxfQTlmUXZyOFNZOU9aYVJ6YnVoWHdvU3lLNTlBOVlhUEtwUi1tVjFUYm8?oc=5",
+      "public_author": "TradingView",
+      "activity_signal": "EDUCATION: Mastering One Pair – Why Less Is More in Forex for PEPPERSTONE:GBPUSD by TLTurnerTV - TradingView",
+      "intent_signal": "Matched public news query: forex trading educator",
+      "activity_score": 56,
+      "compliance_status": "public_news_signal_no_contact_data",
+      "recommended_offer": "IB and affiliate partnership proposal",
+      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
+    },
+    {
+      "lead_id": "RSS-2026-12-07-affiliate-ib-habby-forex-builds-trading-brand-on-education-and-entrepreneurship-thisd",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-10-27T07:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -1871,8 +1966,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-affiliate-ib-poland-fines-two-us-trading-education-firms-5-7m-for-pyramid-schemes-fin",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-affiliate-ib-poland-fines-two-us-trading-education-firms-5-7m-for-pyramid-schemes-fin",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2025-12-30T08:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -1890,8 +1985,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-affiliate-ib-trustfinance-announces-2026-community-choice-awards-winners-across-forex",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-affiliate-ib-trustfinance-announces-2026-community-choice-awards-winners-across-forex",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-11-15T08:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -1909,8 +2004,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-affiliate-ib-community-banks-sue-us-regulator-over-crypto-firm-charters-reuters",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-affiliate-ib-community-banks-sue-us-regulator-over-crypto-firm-charters-reuters",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-10-02T07:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -1928,8 +2023,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-affiliate-ib-deep-dive-anthropic-s-blockbuster-debut-fuels-crypto-s-next-tokenization",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-affiliate-ib-deep-dive-anthropic-s-blockbuster-debut-fuels-crypto-s-next-tokenization",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-11-19T08:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -1947,8 +2042,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-affiliate-ib-bitunix-talk-show-at-token2049-from-education-to-community-kols-say-trad",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-affiliate-ib-bitunix-talk-show-at-token2049-from-education-to-community-kols-say-trad",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-10-16T07:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -1966,8 +2061,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-affiliate-ib-crypto-stocks-how-the-sec-s-tokenized-equities-policy-could-transform-st",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-affiliate-ib-crypto-stocks-how-the-sec-s-tokenized-equities-policy-could-transform-st",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-09-18T07:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -1985,8 +2080,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-affiliate-ib-coinbase-and-stablecore-bring-crypto-trading-custody-and-stablecoin-paym",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-affiliate-ib-coinbase-and-stablecore-bring-crypto-trading-custody-and-stablecoin-paym",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-09-17T07:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -2004,27 +2099,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-affiliate-ib-top-gold-signals-telegram-groups-2026-8-groups-ranked-by-real-pip-log-pe",
-      "feed_date": "2026-12-06",
-      "last_seen_at": "2026-08-13T07:00:00.000Z",
-      "freshness_tier": "stale",
-      "lead_type": "Public News Intent Signal",
-      "target_product": "Affiliate / IB",
-      "market": "Global",
-      "language": "English",
-      "source_type": "Google News RSS public search",
-      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVnppcU4xVVc3eVpBUWVQc2xPd1d0ekYwcmJnZ3dxSjQ4X0hWQXBKbVItODlRWlk0ZzhuVzlLOWU0Z2lRaWI2bmIxNXZaWlVBeElOM2dsWk1hX2M4OEtEWWVoNWxadk1FWUdmMXZfR01IeDF3aTNMNXBnVTNnMy1SMDdYbkIxbDhzN014cnROR0FkMWNnSHMxeDJKQ0w0cGxhR1Y1clpDSUQ3UFF5TkI4?oc=5",
-      "public_author": "Crypto News",
-      "activity_signal": "Top Gold signals Telegram groups 2026: 8 groups ranked by real pip-log performance - Crypto News",
-      "intent_signal": "Matched public news query: trading signals group",
-      "activity_score": 56,
-      "compliance_status": "public_news_signal_no_contact_data",
-      "recommended_offer": "IB and affiliate partnership proposal",
-      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
-    },
-    {
-      "lead_id": "RSS-2026-12-06-affiliate-ib-nebius-shares-rise-8-after-key-trading-signal-benzinga",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-affiliate-ib-nebius-shares-rise-8-after-key-trading-signal-benzinga",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-11-15T08:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -2042,18 +2118,18 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-affiliate-ib-gs-securities-implements-acuity-ai-trading-signals-fx-news-group",
-      "feed_date": "2026-12-06",
-      "last_seen_at": "2026-10-19T07:00:00.000Z",
+      "lead_id": "RSS-2026-12-07-affiliate-ib-top-gold-signals-telegram-groups-2026-8-groups-ranked-by-real-pip-log-pe",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-08-13T07:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
       "target_product": "Affiliate / IB",
       "market": "Global",
       "language": "English",
       "source_type": "Google News RSS public search",
-      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkVzZkRKcTJ1R011YmMtd1lOU2hSd3VSbm1DcE5JWW9MWFYwd2kybHZXS0FGMTJDYTBBWS1qaVg1SENtcnp5bUtwY3V5VWZJRzNreUZrNjZGX25zcHpWdEI0TDVhV19lcjJtZDN5eHZ2b2xVVFBUSVZRWWlBS1Y4TXhqMVFJVTFTdmw4bnQ2bDExNmI5a0lTRDZZVGY?oc=5",
-      "public_author": "FX News Group",
-      "activity_signal": "GS Securities implements Acuity AI trading signals - FX News Group",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVnppcU4xVVc3eVpBUWVQc2xPd1d0ekYwcmJnZ3dxSjQ4X0hWQXBKbVItODlRWlk0ZzhuVzlLOWU0Z2lRaWI2bmIxNXZaWlVBeElOM2dsWk1hX2M4OEtEWWVoNWxadk1FWUdmMXZfR01IeDF3aTNMNXBnVTNnMy1SMDdYbkIxbDhzN014cnROR0FkMWNnSHMxeDJKQ0w0cGxhR1Y1clpDSUQ3UFF5TkI4?oc=5",
+      "public_author": "Crypto News",
+      "activity_signal": "Top Gold signals Telegram groups 2026: 8 groups ranked by real pip-log performance - Crypto News",
       "intent_signal": "Matched public news query: trading signals group",
       "activity_score": 56,
       "compliance_status": "public_news_signal_no_contact_data",
@@ -2061,46 +2137,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-affiliate-ib-favourable-signals-for-lords-group-trading-numerous-insiders-acquired-st",
-      "feed_date": "2026-12-06",
-      "last_seen_at": "2026-04-29T07:00:00.000Z",
-      "freshness_tier": "stale",
-      "lead_type": "Public News Intent Signal",
-      "target_product": "Affiliate / IB",
-      "market": "Global",
-      "language": "English",
-      "source_type": "Google News RSS public search",
-      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN3pxSlE5WnJkeXVKalp5czBVaXVreFFkeTNoVVhDQlptc2lHOTMyczM0MHpqcGQ4b3hJcGJ3eUc0eVd4ZnVsMEQtZGlIY01TVTFtT2UzaWVTaFFqeEtIR3lsRWE3c012alRUeUxlYkp1YmJfRTl1NUFfdjBvRURYY251WUNMN0xKcG1HalZHeXRUUHJxcGxNOEZvMmVvclFwTHNtQ01R?oc=5",
-      "public_author": "Yahoo Finance",
-      "activity_signal": "Favourable Signals For Lords Group Trading: Numerous Insiders Acquired Stock - Yahoo Finance",
-      "intent_signal": "Matched public news query: trading signals group",
-      "activity_score": 56,
-      "compliance_status": "public_news_signal_no_contact_data",
-      "recommended_offer": "IB and affiliate partnership proposal",
-      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
-    },
-    {
-      "lead_id": "RSS-2026-12-06-fx-mt4-mt5-eur-usd-looks-oversold-but-how-much-lower-could-it-go-3-12-daily-forex",
-      "feed_date": "2026-12-06",
-      "last_seen_at": "2026-12-03T10:08:11.000Z",
-      "freshness_tier": "cooling_7d",
-      "lead_type": "Public News Intent Signal",
-      "target_product": "FX",
-      "market": "Global",
-      "language": "English",
-      "source_type": "Google News RSS public search",
-      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSWtlYTVIckZYZUhNNm9jdG1iT3lrdEdncWx0OU9OblVUY3RvenJJYXdtYkgxTW5rTk8wdm81dkhKOXNpSU8tU3N4QjY0UzBSbk9VWUFoX0tkS1REQWhvQU1KdEZsYmJBQ3FrNDhoaW5ZR1JpYkNUZXZhSXlIa2NhbkRKSndfdlZuLWZVVndBdlZBQTBKbHNOS1AzZ3hLTVU?oc=5",
-      "public_author": "Daily Forex",
-      "activity_signal": "EUR/USD Looks Oversold, but How Much Lower Could It Go? 3/12 - Daily Forex",
-      "intent_signal": "Matched public news query: EURUSD trading",
-      "activity_score": 54,
-      "compliance_status": "public_news_signal_no_contact_data",
-      "recommended_offer": "MT5 demo account onboarding",
-      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
-    },
-    {
-      "lead_id": "RSS-2026-12-06-affiliate-ib-mk-signal-mk-signal-detects-andersen-group-sell-signal-reports-71-9-retu",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-affiliate-ib-mk-signal-mk-signal-detects-andersen-group-sell-signal-reports-71-9-retu",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-12-02T01:08:07.000Z",
       "freshness_tier": "cooling_7d",
       "lead_type": "Public News Intent Signal",
@@ -2118,8 +2156,27 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-fx-mt4-mt5-eur-usd-tests-18-year-support-raising-potential-reversal-risks-across-us",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-affiliate-ib-will-bt-group-stock-break-gbx207-89-resistance-amid-overbought-momentum-",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-12-03T09:41:45.000Z",
+      "freshness_tier": "cooling_7d",
+      "lead_type": "Public News Intent Signal",
+      "target_product": "Affiliate / IB",
+      "market": "Global",
+      "language": "English",
+      "source_type": "Google News RSS public search",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS0ZPZWlZRnNwV1IwN2M0TC1zazEzYVJuaHVwTEx2Zk9EdFdTZU00SmR4UmVoMW1kamZiTXpyQ0IyT3l6ZmtzRFRzMHltNzVNdWJEX3ZvYTc3Vm9zNzhtb2R3S0NTMWo1QTBIejZQdjJuRFlyeld5djl6UGRsaGlLQWFQQkFWajg?oc=5",
+      "public_author": "Traders Union",
+      "activity_signal": "Will BT Group stock break GBX207.89 resistance amid overbought momentum signals? - Traders Union",
+      "intent_signal": "Matched public news query: trading signals group",
+      "activity_score": 54,
+      "compliance_status": "public_news_signal_no_contact_data",
+      "recommended_offer": "IB and affiliate partnership proposal",
+      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
+    },
+    {
+      "lead_id": "RSS-2026-12-07-fx-mt4-mt5-eur-usd-tests-18-year-support-raising-potential-reversal-risks-across-us",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-11-18T08:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -2137,8 +2194,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-fx-mt4-mt5-cxm-review-2026-investing-com",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-fx-mt4-mt5-cxm-review-2026-investing-com",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-11-03T08:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -2156,8 +2213,84 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-crypto-futures-perps-and-swaps-how-to-trade-the-news-on-decrypt-decrypt",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-gold-silver-oil-silver-has-crashed-60-from-its-peak-is-xagusd-finally-becoming-the-more-",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-11-17T08:00:00.000Z",
+      "freshness_tier": "stale",
+      "lead_type": "Public News Intent Signal",
+      "target_product": "Metals / Energy CFD",
+      "market": "Global",
+      "language": "English",
+      "source_type": "Google News RSS public search",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOb1lPZ1RpdXUtbVdZdUx5ZGhzOEJlUXI1bDdtN2Z1V3Yza25yRFhjQmI0bE9OZGtLS1c4UHI2ZGxUTG13UEpzRTBkdUxnc0syc1BSUDVMUm1kMm50VkxOUUpTRjhIeTFYZnJKbkI0U2ZuLXE3MHY3LVlndXFhTVRqMldsRHJ2MFdCOFphbEVTbW1wT19JZGdONTk0YzBIUGQxclYtTg?oc=5",
+      "public_author": "Mitrade",
+      "activity_signal": "Silver has crashed 60% from its peak — is XAGUSD finally becoming the more interesting precious-metals trade? - Mitrade",
+      "intent_signal": "Matched public news query: silver trading XAGUSD",
+      "activity_score": 48,
+      "compliance_status": "public_news_signal_no_contact_data",
+      "recommended_offer": "Gold, silver and oil CFD sample feed",
+      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
+    },
+    {
+      "lead_id": "RSS-2026-12-07-gold-silver-oil-silver-price-forecast-bears-stay-in-control-as-xag-usd-forms-fresh-lower",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-11-16T08:00:00.000Z",
+      "freshness_tier": "stale",
+      "lead_type": "Public News Intent Signal",
+      "target_product": "Metals / Energy CFD",
+      "market": "Global",
+      "language": "English",
+      "source_type": "Google News RSS public search",
+      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZ0JlRUg0VDJyaFVmM2ZYRnNpdk1Bb01QU0FwYkFuUGU5SFFrQ1ZxbUJPZGVWeDVBM2VyaFJ2VE1VNTJJbURjTUNheVU2S2c1dUk2NjRyclVaUVhfbEFKZDcxUzlfelU3WmJZdURnYkstTkRNTWM3SnBfLW5zUEpFYlA1WnBCRTFLdnI5THBhc3g1RHoyaEF4NUl0Qk9aaVh1TVVpenJqRDdfYk9oNnZVU0NVVXB2UW1FVzZEZW5PWVk3eUgxZ1NJeVR6aEV3eWcxa2FFQ3F6ZkVTN3c?oc=5",
+      "public_author": "www.tmgm.com",
+      "activity_signal": "Silver Price Forecast: Bears stay in control as XAG/USD forms fresh lower lows - www.tmgm.com",
+      "intent_signal": "Matched public news query: silver trading XAGUSD",
+      "activity_score": 48,
+      "compliance_status": "public_news_signal_no_contact_data",
+      "recommended_offer": "Gold, silver and oil CFD sample feed",
+      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
+    },
+    {
+      "lead_id": "RSS-2026-12-07-gold-silver-oil-silver-xag-forecast-fed-minutes-and-10-year-auction-test-xagusd-sellers-",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-10-07T07:00:00.000Z",
+      "freshness_tier": "stale",
+      "lead_type": "Public News Intent Signal",
+      "target_product": "Metals / Energy CFD",
+      "market": "Global",
+      "language": "English",
+      "source_type": "Google News RSS public search",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNay1sQklfV3FOa2o3MjdEcHpQNHByNzk1bGRSVEJGeUdPdXQ0Z245dkZXLWFYUG8wNW01Mk1BaVFoektIQUN1d0RUUENfV1lDQk9hRkR4ZU10WklBVnc3YVpNc0ZUMmk2SnpYXzdoWXEwRUJLUU0zV1c1RGxqWEUtaFpYbFNwVmxtcjh0cHI5N3NYZWJaOUFhdm5nbGNXdEdnckdXdlNpQ1JQZmJvOFN3OU1EaUdlOWJZN2w4M2Jrbw?oc=5",
+      "public_author": "FXEmpire",
+      "activity_signal": "Silver (XAG) Forecast: Fed Minutes and 10-Year Auction Test XAGUSD Sellers - FXEmpire",
+      "intent_signal": "Matched public news query: silver trading XAGUSD",
+      "activity_score": 48,
+      "compliance_status": "public_news_signal_no_contact_data",
+      "recommended_offer": "Gold, silver and oil CFD sample feed",
+      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
+    },
+    {
+      "lead_id": "RSS-2026-12-07-gold-silver-oil-silver-price-prediction-holds-near-64-as-xagusd-traders-track-deeper-sup",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-09-29T07:00:00.000Z",
+      "freshness_tier": "stale",
+      "lead_type": "Public News Intent Signal",
+      "target_product": "Metals / Energy CFD",
+      "market": "Global",
+      "language": "English",
+      "source_type": "Google News RSS public search",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ3RSVkl4MzYzY09fMWQ0NV9ocHNXci1HNmZ4ZnZ5Qzd3anRRRUhHUmpBU3JwUllYaS1rZ05yQ2F6TVBkRDJfRkR3UjlqZldNSkVlMEtfMjAyUTNxakJickxQS2N1elhON2JsWGVjWnoyd09RQnd5TVFhZHFVRE83YUNkQjV4cFQwcjEtOWlCSXNpQW1RMGVSTWZGMWgweHJJRVJhbU9rQ2hIaGRhMjdr?oc=5",
+      "public_author": "Brave New Coin",
+      "activity_signal": "Silver Price Prediction: Holds Near $64 as XAGUSD Traders Track Deeper Support - Brave New Coin",
+      "intent_signal": "Matched public news query: silver trading XAGUSD",
+      "activity_score": 48,
+      "compliance_status": "public_news_signal_no_contact_data",
+      "recommended_offer": "Gold, silver and oil CFD sample feed",
+      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
+    },
+    {
+      "lead_id": "RSS-2026-12-07-crypto-futures-perps-and-swaps-how-to-trade-the-news-on-decrypt-decrypt",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-11-23T08:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -2175,8 +2308,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-crypto-futures-us-stock-perps-what-traders-buy-on-an-exchange-and-in-a-prop-evaluation-",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-crypto-futures-us-stock-perps-what-traders-buy-on-an-exchange-and-in-a-prop-evaluation-",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-11-18T08:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -2194,8 +2327,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-crypto-futures-housing-all-of-finance-the-rise-of-perps-and-hyperliquid-panteracapital-",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-crypto-futures-housing-all-of-finance-the-rise-of-perps-and-hyperliquid-panteracapital-",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-06-02T07:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -2213,8 +2346,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-stocks-options-the-best-investing-apps-of-december-2026-cnbc",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-stocks-options-the-best-investing-apps-of-december-2026-cnbc",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-11-24T08:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -2232,8 +2365,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-stocks-options-trump-s-financial-disclosure-reveals-spacex-tesla-nvidia-trades-forbes",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-stocks-options-trump-s-financial-disclosure-reveals-spacex-tesla-nvidia-trades-forbes",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-11-19T08:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -2251,8 +2384,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-stocks-options-nvidia-nvda-tesla-tsla-and-apple-appl-are-going-onchain-here-s-how-okx-a",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-stocks-options-nvidia-nvda-tesla-tsla-and-apple-appl-are-going-onchain-here-s-how-okx-a",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-10-05T07:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -2270,27 +2403,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-stocks-options-insider-trades-nvidia-tesla-uber-among-notable-names-o-nyse-seeking-alph",
-      "feed_date": "2026-12-06",
-      "last_seen_at": "2026-09-12T07:00:00.000Z",
-      "freshness_tier": "stale",
-      "lead_type": "Public News Intent Signal",
-      "target_product": "Stocks / Options",
-      "market": "Global",
-      "language": "English",
-      "source_type": "Google News RSS public search",
-      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMU9icG8tRUpmcXhRVHE5cUt1Y1o5UGdRRmZaYnhtM0k2YzdtUmVLMTVacHZCYnQ4VkEweDVQaGw3Qkk5WE5rT09ld0NXMUxRXzZ6NWZvZDB4c1NhalB5dEEtTE9ieGxZVXhBRmFtb3ZIZFNacnJNVVJQTnZKT2tMU1JIa01jbGxxb185LWhkSkRVZmN1?oc=5",
-      "public_author": "Seeking Alpha",
-      "activity_signal": "Insider trades: Nvidia, Tesla, Uber among notable names (O:NYSE) - Seeking Alpha",
-      "intent_signal": "Matched public news query: NVDA TSLA trading",
-      "activity_score": 48,
-      "compliance_status": "public_news_signal_no_contact_data",
-      "recommended_offer": "Stock broker comparison and signup flow",
-      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
-    },
-    {
-      "lead_id": "RSS-2026-12-06-stocks-options-godfather-of-options-sees-spacex-surpassing-nvidia-tesla-as-early-trades",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-stocks-options-godfather-of-options-sees-spacex-surpassing-nvidia-tesla-as-early-trades",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-06-16T07:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -2308,8 +2422,8 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-stocks-options-apple-nvidia-and-tesla-shares-now-trade-on-solana-why-did-securitize-cho",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-stocks-options-apple-nvidia-and-tesla-shares-now-trade-on-solana-why-did-securitize-cho",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-10-09T07:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -2327,8 +2441,27 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-affiliate-ib-pu-prime-puts-trader-education-and-latam-outlook-in-focus-at-fx-expo-med",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-stocks-options-insider-trades-nvidia-tesla-uber-among-notable-names-o-nyse-seeking-alph",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-09-12T07:00:00.000Z",
+      "freshness_tier": "stale",
+      "lead_type": "Public News Intent Signal",
+      "target_product": "Stocks / Options",
+      "market": "Global",
+      "language": "English",
+      "source_type": "Google News RSS public search",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMU9icG8tRUpmcXhRVHE5cUt1Y1o5UGdRRmZaYnhtM0k2YzdtUmVLMTVacHZCYnQ4VkEweDVQaGw3Qkk5WE5rT09ld0NXMUxRXzZ6NWZvZDB4c1NhalB5dEEtTE9ieGxZVXhBRmFtb3ZIZFNacnJNVVJQTnZKT2tMU1JIa01jbGxxb185LWhkSkRVZmN1?oc=5",
+      "public_author": "Seeking Alpha",
+      "activity_signal": "Insider trades: Nvidia, Tesla, Uber among notable names (O:NYSE) - Seeking Alpha",
+      "intent_signal": "Matched public news query: NVDA TSLA trading",
+      "activity_score": 48,
+      "compliance_status": "public_news_signal_no_contact_data",
+      "recommended_offer": "Stock broker comparison and signup flow",
+      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
+    },
+    {
+      "lead_id": "RSS-2026-12-07-affiliate-ib-pu-prime-puts-trader-education-and-latam-outlook-in-focus-at-fx-expo-med",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-10-27T07:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
@@ -2346,8 +2479,27 @@
       "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
     },
     {
-      "lead_id": "RSS-2026-12-06-affiliate-ib-best-vip-forex-signals-telegram-channels-2026-7-premium-groups-worth-joi",
-      "feed_date": "2026-12-06",
+      "lead_id": "RSS-2026-12-07-affiliate-ib-ctrader-mobile-5-11-release-includes-new-signals-app-and-market-on-open-",
+      "feed_date": "2026-12-07",
+      "last_seen_at": "2026-11-18T09:33:37.000Z",
+      "freshness_tier": "stale",
+      "lead_type": "Public News Intent Signal",
+      "target_product": "Affiliate / IB",
+      "market": "Global",
+      "language": "English",
+      "source_type": "Google News RSS public search",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQV0ppeWh5b0JhR3A3MjMyRDNPMVlEU0o2czNTczJndG1zdnQ3TmNqczBnU0EtTjhuZ2g4NHBSYzFMd0NnRDZjc2FMX2xQcU9sdkxqVUg3cjQxU01vN2VMMUdubVNtQTlTSHpkNGZKRmkzNFVYWkNvNGFYbWNHeXlwakp1cm5TRF9HUUdzcmFVSDFRdU5GMkpUbzh2dHNPUDV0LWxUTlRkM2h4SXk3SlI2RjBpalY1NEZYLS1Pd2M2MFZ2dw?oc=5",
+      "public_author": "FX News Group",
+      "activity_signal": "cTrader Mobile 5.11 release includes new Signals app and market-on-open orders - FX News Group",
+      "intent_signal": "Matched public news query: trading signals group",
+      "activity_score": 48,
+      "compliance_status": "public_news_signal_no_contact_data",
+      "recommended_offer": "IB and affiliate partnership proposal",
+      "next_action": "Review source, identify author/company/channel, then enrich only through lawful public or vendor sources"
+    },
+    {
+      "lead_id": "RSS-2026-12-07-affiliate-ib-best-vip-forex-signals-telegram-channels-2026-7-premium-groups-worth-joi",
+      "feed_date": "2026-12-07",
       "last_seen_at": "2026-08-05T07:00:00.000Z",
       "freshness_tier": "stale",
       "lead_type": "Public News Intent Signal",
